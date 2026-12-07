@@ -2,11 +2,11 @@
 
 隱私優先：僅使用 GitHub `@帳號` 與公開倉庫中繼資料。
 
-- 產生時間：`2026-11-30 13:32（台北時間）`
-- 動態視窗：近 **7** 天（自 `2026-11-23T05:32:44Z`）
+- 產生時間：`2026-12-07 13:35（台北時間）`
+- 動態視窗：近 **7** 天（自 `2026-11-30T05:35:33Z`）
 - 名冊帳號：**51**
 - 本週精選：**10**
-- 公開非 fork 倉庫總數：**1054**
+- 公開非 fork 倉庫總數：**1057**
 
 > **隱私：** 僅列出 @帳號 與公開倉庫名稱／網址／說明；不含真實姓名、院所或 commit 內容。
 
@@ -16,20 +16,20 @@
 
 ## 本週值得追蹤
 
-近 7 天掃描 51 個名冊帳號，精選 10 則值得追蹤的臨床／醫工動態；另略過 16 則較安靜或非臨床向更新。
+近 7 天掃描 51 個名冊帳號，精選 10 則值得追蹤的臨床／醫工動態；另略過 17 則較安靜或非臨床向更新。
 
-- [@u9401066](https://github.com/u9401066) — 新建 急診／急重症「Barotrauma-CrewWorkPriorities」；更新了 醫學影像／放射「dicom-overlay-agent」、臨床指引／路徑「med-paper-assistant」、臨床指引／路徑「medical-benchmark-collection」 等 6 個
+- [@htlin222](https://github.com/htlin222) — 新建 文獻／臨床試驗「trial-sequential-analysis-skill」；更新了 腫瘤／血液相關「lin-hsiehting」、臨床指引／路徑「robust-lit-review」、臨床指引／路徑「openevidence-mcp」
+- [@odafeng](https://github.com/odafeng) — 更新了 臨床指引／路徑「hemorrhoids-postop」、腫瘤／血液相關「Stage_III_Colon_EDR」、臨床指引／路徑「MedFeedJournalTracker」
+- [@u9401066](https://github.com/u9401066) — 更新了 急診／急重症「Barotrauma-CrewWorkPriorities」、文獻／臨床試驗「pubmed-search-mcp」、臨床指引／路徑「med-paper-assistant」
 - [@agoodbear](https://github.com/agoodbear) — 更新了 急診／急重症「tw-er-ref-2x9k」、「em-pulse-tw」
-- [@htlin222](https://github.com/htlin222) — 更新了 腫瘤／血液相關「lin-hsiehting」、「nccn-guidelines-downloader」
 - [@TLAN1012](https://github.com/TLAN1012) — 更新了 健保／編碼與申報「NHI-Rules」、護理「Taiwan_Nurse_CNT」
-- [@erichuang777777](https://github.com/erichuang777777) — 更新了 腫瘤／血液相關「2026_NTUCC_breastcacner_movie」
+- [@ckt520728](https://github.com/ckt520728) — 更新了 生理訊號／波形「kidney-cognition-lab」
+- [@keanu77](https://github.com/keanu77) — 更新了 臨床指引／路徑「review.sportsmedicine」
 - [@shin13](https://github.com/shin13) — 更新了 藥學／藥品資訊「opentaimed」
 - [@t0mst0ne](https://github.com/t0mst0ne) — 更新了 文獻／臨床試驗「medical-journal-daily-agent」
 - [@tsaiid](https://github.com/tsaiid) — 更新了 醫學影像／放射「structured-reporting-web-tools」
-- [@odafeng](https://github.com/odafeng) — 更新了 臨床指引／路徑「hemorrhoids-postop」、腫瘤／血液相關「Stage_III_Colon_EDR」
-- [@cutemo0953](https://github.com/cutemo0953) — 更新了 文獻／臨床試驗「nslin-site」
 
-_另有 16 個帳號本週僅有個人網站、學習筆記或其他非臨床向公開推送，未列入上方精選。_
+_另有 17 個帳號本週僅有個人網站、學習筆記或其他非臨床向公開推送，未列入上方精選。_
 
 ---
 
@@ -115,7 +115,7 @@ GitHub 帳號頁 [ttpcfmd](https://github.com/ttpcfmd) 仍在（標題為衛生�
 
 完整列表見 [repos.md](./repos.md) 或網頁搜尋介面。
 
-共 **1054** 個倉庫、**51** 個帳號。
+共 **1057** 個倉庫、**51** 個帳號。
 
 來源：[erichuang777777/awesome-tw-physician-engineer](https://github.com/erichuang777777/awesome-tw-physician-engineer)
 
