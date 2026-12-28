@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-28T04:09:12Z",
-  "generated_at_taipei": "2026-12-28 12:09（台北時間）",
+  "generated_at": "2026-12-28T17:42:33Z",
+  "generated_at_taipei": "2026-12-29 01:42（台北時間）",
   "window_days": 7,
-  "window_start": "2026-12-21T04:09:12Z",
+  "window_start": "2026-12-21T17:42:33Z",
   "roster_count": 51,
   "active_count": 24,
   "privacy_note": "僅列出 @帳號 與公開倉庫名稱／網址／說明；不含真實姓名、院所或 commit 內容。",
@@ -16,11 +16,21 @@
           "name": "tw-er-ref-2x9k",
           "url": "https://github.com/agoodbear/tw-er-ref-2x9k",
           "created_at": "2026-04-04T05:46:34Z",
-          "pushed_at": "2026-12-28T04:07:41Z",
+          "pushed_at": "2026-12-28T17:29:56Z",
           "is_new": false,
           "recently_pushed": true,
           "intro_zh": "問題：說明未寫具體痛點；做法：急診／急重症速查參考",
           "theme": "急診／急重症"
+        },
+        {
+          "name": "agoodbear.github.io",
+          "url": "https://github.com/agoodbear/agoodbear.github.io",
+          "created_at": "2023-12-14T11:50:01Z",
+          "pushed_at": "2026-12-28T13:20:14Z",
+          "is_new": false,
+          "recently_pushed": true,
+          "intro_zh": "問題：個人頁面，沒有單一待解問題；做法：作品集站，沒有可單獨說明的做法",
+          "theme": "個人網站／部落格"
         },
         {
           "name": "em-pulse-tw",
@@ -33,23 +43,13 @@
           "theme": "急診／急重症"
         },
         {
-          "name": "agoodbear.github.io",
-          "url": "https://github.com/agoodbear/agoodbear.github.io",
-          "created_at": "2023-12-14T11:50:01Z",
-          "pushed_at": "2026-12-28T00:23:35Z",
-          "is_new": false,
-          "recently_pushed": true,
-          "intro_zh": "問題：個人頁面，沒有單一待解問題；做法：作品集站，沒有可單獨說明的做法",
-          "theme": "個人網站／部落格"
-        },
-        {
           "name": "er-guide",
           "url": "https://github.com/agoodbear/er-guide",
           "created_at": "2026-12-25T00:32:56Z",
           "pushed_at": "2026-12-27T09:56:57Z",
           "is_new": true,
           "recently_pushed": true,
-          "intro_zh": "問題：說明未寫具體痛點；做法：急診3D帶路",
+          "intro_zh": "問題：病人與家屬在急診裡不容易找到要去的地方；做法：急診 3D 帶路網頁，選目的地後逐步指路，附看診流程與候診資訊（測試版）。",
           "theme": "急診／急重症"
         }
       ],
@@ -65,7 +65,7 @@
           "pushed_at": "2026-12-26T13:09:00Z"
         }
       ],
-      "summary_zh": "@agoodbear 本週新建公開倉庫 「er-guide」；更新倉庫 「tw-er-ref-2x9k」、「em-pulse-tw」、「agoodbear.github.io」。"
+      "summary_zh": "@agoodbear 本週新建公開倉庫 「er-guide」；更新倉庫 「tw-er-ref-2x9k」、「agoodbear.github.io」、「em-pulse-tw」。"
     },
     {
       "login": "ckt520728",
@@ -78,7 +78,7 @@
           "pushed_at": "2026-12-26T09:47:40Z",
           "is_new": true,
           "recently_pushed": true,
-          "intro_zh": "問題：說明不足，看不出具體痛點；做法：discovery lab rsi：依名稱推斷的工具／實驗沒有可讀說明",
+          "intro_zh": "問題：自主探索型研究代理的行為不易觀察；做法：模擬代理逐步做實驗、提出主張並通過門檻的儀表板，實驗紀錄存於資料庫（內容為模擬）。",
           "theme": null
         },
         {
@@ -190,7 +190,7 @@
           "name": "stanford-public-events",
           "url": "https://github.com/didiowen/stanford-public-events",
           "created_at": "2026-10-26T22:33:40Z",
-          "pushed_at": "2026-12-27T12:32:46Z",
+          "pushed_at": "2026-12-28T12:33:07Z",
           "is_new": false,
           "recently_pushed": true,
           "intro_zh": "問題：校園公開活動散在官網，不好訂閱進行事曆；做法：從活動 API 篩出對外開放場次，輸出可訂閱的 .ics",
@@ -211,7 +211,7 @@
         {
           "repo": "didiowen/stanford-public-events",
           "url": "https://github.com/didiowen/stanford-public-events",
-          "pushed_at": "2026-12-27T12:32:47Z"
+          "pushed_at": "2026-12-28T12:33:08Z"
         },
         {
           "repo": "didiowen/journal-atlas",
@@ -236,6 +236,26 @@
       "profile_url": "https://github.com/drpwchen",
       "repos": [
         {
+          "name": "lecture-to-notes",
+          "url": "https://github.com/drpwchen/lecture-to-notes",
+          "created_at": "2026-08-02T14:38:46Z",
+          "pushed_at": "2026-12-28T12:25:24Z",
+          "is_new": false,
+          "recently_pushed": true,
+          "intro_zh": "問題：現場錄音無法快速轉換為結構化筆記；做法：將錄音轉換為同步的 HTML 瀏覽器，整合視頻、逐字稿和摘要",
+          "theme": "生成式 AI／LLM"
+        },
+        {
+          "name": "textbook-to-note",
+          "url": "https://github.com/drpwchen/textbook-to-note",
+          "created_at": "2026-07-19T03:33:46Z",
+          "pushed_at": "2026-12-28T11:59:41Z",
+          "is_new": false,
+          "recently_pushed": true,
+          "intro_zh": "問題：無法有效整理和搜尋大量教科書內容；做法：將 PDF 教科書轉換為可搜尋的知識庫和結構化筆記",
+          "theme": "生成式 AI／LLM"
+        },
+        {
           "name": "ask-your-library",
           "url": "https://github.com/drpwchen/ask-your-library",
           "created_at": "2026-06-22T07:54:15Z",
@@ -243,26 +263,6 @@
           "is_new": false,
           "recently_pushed": true,
           "intro_zh": "問題：說明未寫具體痛點；做法：搜尋筆記／教科書／講義／MCP／伺服器的筆記",
-          "theme": "生成式 AI／LLM"
-        },
-        {
-          "name": "textbook-to-note",
-          "url": "https://github.com/drpwchen/textbook-to-note",
-          "created_at": "2026-07-19T03:33:46Z",
-          "pushed_at": "2026-12-25T07:30:14Z",
-          "is_new": false,
-          "recently_pushed": true,
-          "intro_zh": "問題：無法有效整理和搜尋大量教科書內容；做法：將 PDF 教科書轉換為可搜尋的知識庫和結構化筆記",
-          "theme": "生成式 AI／LLM"
-        },
-        {
-          "name": "lecture-to-notes",
-          "url": "https://github.com/drpwchen/lecture-to-notes",
-          "created_at": "2026-08-02T14:38:46Z",
-          "pushed_at": "2026-12-25T05:55:49Z",
-          "is_new": false,
-          "recently_pushed": true,
-          "intro_zh": "問題：現場錄音無法快速轉換為結構化筆記；做法：將錄音轉換為同步的 HTML 瀏覽器，整合視頻、逐字稿和摘要",
           "theme": "生成式 AI／LLM"
         },
         {
@@ -282,7 +282,7 @@
           "pushed_at": "2026-12-24T02:38:28Z",
           "is_new": true,
           "recently_pushed": true,
-          "intro_zh": "問題：說明不足，看不出具體痛點；做法：生成式 AI／LLM方向工具或實驗說明不足",
+          "intro_zh": "問題：AI 命令列工具的用量與預算不易掌握；做法：顯示用量狀態列、預算防護 hook 與 GO/PACE/STOP 節奏判斷。",
           "theme": "生成式 AI／LLM"
         },
         {
@@ -310,7 +310,12 @@
         {
           "repo": "drpwchen/lecture-to-notes",
           "url": "https://github.com/drpwchen/lecture-to-notes",
-          "pushed_at": "2026-12-25T03:01:01Z"
+          "pushed_at": "2026-12-28T12:25:24Z"
+        },
+        {
+          "repo": "drpwchen/ask-your-library",
+          "url": "https://github.com/drpwchen/ask-your-library",
+          "pushed_at": "2026-12-27T15:25:03Z"
         },
         {
           "repo": "drpwchen/codex-pacer",
@@ -323,11 +328,6 @@
           "pushed_at": "2026-12-23T22:36:13Z"
         },
         {
-          "repo": "drpwchen/ask-your-library",
-          "url": "https://github.com/drpwchen/ask-your-library",
-          "pushed_at": "2026-12-23T12:33:29Z"
-        },
-        {
           "repo": "drpwchen/claude-pacer",
           "url": "https://github.com/drpwchen/claude-pacer",
           "pushed_at": "2026-12-24T02:35:51Z"
@@ -338,12 +338,22 @@
           "pushed_at": "2026-12-24T01:50:13Z"
         }
       ],
-      "summary_zh": "@drpwchen 本週新建公開倉庫 「agy-pacer」；更新倉庫 「ask-your-library」、「textbook-to-note」、「lecture-to-notes」、「codex-pacer」、「claude-pacer」 等 6 個。"
+      "summary_zh": "@drpwchen 本週新建公開倉庫 「agy-pacer」；更新倉庫 「lecture-to-notes」、「textbook-to-note」、「ask-your-library」、「codex-pacer」、「claude-pacer」 等 6 個。"
     },
     {
       "login": "erichuang777777",
       "profile_url": "https://github.com/erichuang777777",
       "repos": [
+        {
+          "name": "awesome-tw-physician-engineer",
+          "url": "https://github.com/erichuang777777/awesome-tw-physician-engineer",
+          "created_at": "2026-10-01T18:09:27Z",
+          "pushed_at": "2026-12-28T04:10:35Z",
+          "is_new": false,
+          "recently_pushed": true,
+          "intro_zh": "問題：臨床醫事人員缺乏展示開發能力的平台；做法：彙整具開發能力的醫師工程師名單與專案連結",
+          "theme": null
+        },
         {
           "name": "2026_NTUCC_breastcacner_island",
           "url": "https://github.com/erichuang777777/2026_NTUCC_breastcacner_island",
@@ -351,12 +361,12 @@
           "pushed_at": "2026-12-25T15:40:27Z",
           "is_new": false,
           "recently_pushed": true,
-          "intro_zh": "問題：說明未寫具體痛點；做法：乳癌相關工具；偏腫瘤／血液相關",
+          "intro_zh": "問題：乳癌相關內容需要互動式 3D 呈現；做法：WebGL 場景原型與建模、部署規格。",
           "theme": "腫瘤／血液相關"
         }
       ],
       "recent_pushes": [],
-      "summary_zh": "@erichuang777777 本週更新倉庫 「2026_NTUCC_breastcacner_island」。"
+      "summary_zh": "@erichuang777777 本週更新倉庫 「awesome-tw-physician-engineer」、「2026_NTUCC_breastcacner_island」。"
     },
     {
       "login": "gosienna",
@@ -415,6 +425,16 @@
       ],
       "recent_pushes": [
         {
+          "repo": "gosienna/world_beetle_arena",
+          "url": "https://github.com/gosienna/world_beetle_arena",
+          "pushed_at": "2026-12-27T12:19:31Z"
+        },
+        {
+          "repo": "gosienna/Project03_InfoDepo",
+          "url": "https://github.com/gosienna/Project03_InfoDepo",
+          "pushed_at": "2026-12-27T04:24:55Z"
+        },
+        {
           "repo": "gosienna/wondering_insect_world",
           "url": "https://github.com/gosienna/wondering_insect_world",
           "pushed_at": "2026-12-26T16:46:08Z"
@@ -449,6 +469,16 @@
       "login": "htlin222",
       "profile_url": "https://github.com/htlin222",
       "repos": [
+        {
+          "name": "meta-pipe",
+          "url": "https://github.com/htlin222/meta-pipe",
+          "created_at": "2026-02-05T18:15:18Z",
+          "pushed_at": "2026-12-28T05:36:09Z",
+          "is_new": false,
+          "recently_pushed": true,
+          "intro_zh": "問題：進行系統性回顧時，文獻篩選和數據提取過程繁瑣；做法：自動化九階段流程，生成可用的手稿輸出",
+          "theme": "臨床指引／路徑"
+        },
         {
           "name": "lin-hsiehting",
           "url": "https://github.com/htlin222/lin-hsiehting",
@@ -501,7 +531,7 @@
         }
       ],
       "recent_pushes": [],
-      "summary_zh": "@htlin222 本週新建公開倉庫 「cf-cookiecutter」；更新倉庫 「lin-hsiehting」、「CCChange」、「dotfiles」、「.github」。"
+      "summary_zh": "@htlin222 本週新建公開倉庫 「cf-cookiecutter」；更新倉庫 「meta-pipe」、「lin-hsiehting」、「CCChange」、「dotfiles」、「.github」。"
     },
     {
       "login": "irene2023study",
@@ -532,6 +562,26 @@
       "profile_url": "https://github.com/jjtseng93",
       "repos": [
         {
+          "name": "flea-qml",
+          "url": "https://github.com/jjtseng93/flea-qml",
+          "created_at": "2026-11-15T18:18:42Z",
+          "pushed_at": "2026-12-28T09:36:25Z",
+          "is_new": false,
+          "recently_pushed": true,
+          "intro_zh": "問題：需要跨平台的快速檔案管理器；做法：以 Bun JavaScript 與 QML 撰寫的 Flea 非官方分支。",
+          "theme": null
+        },
+        {
+          "name": "buninu-browser",
+          "url": "https://github.com/jjtseng93/buninu-browser",
+          "created_at": "2026-09-29T17:01:27Z",
+          "pushed_at": "2026-12-28T09:18:13Z",
+          "is_new": false,
+          "recently_pushed": true,
+          "intro_zh": "問題：無法使用通用的瀏覽器引擎進行網頁渲染；做法：提供一個基於 JavaScript 和 WebAssembly 的實驗性瀏覽器引擎",
+          "theme": null
+        },
+        {
           "name": "buninu",
           "url": "https://github.com/jjtseng93/buninu",
           "created_at": "2026-08-17T09:18:24Z",
@@ -539,16 +589,6 @@
           "is_new": false,
           "recently_pushed": true,
           "intro_zh": "問題：在不同作業系統中無法快速啟動類 Unix 環境；做法：提供一個命令即可在瀏覽器或終端機啟動的可攜式用戶空間",
-          "theme": null
-        },
-        {
-          "name": "buninu-browser",
-          "url": "https://github.com/jjtseng93/buninu-browser",
-          "created_at": "2026-09-29T17:01:27Z",
-          "pushed_at": "2026-12-27T13:10:17Z",
-          "is_new": false,
-          "recently_pushed": true,
-          "intro_zh": "問題：無法使用通用的瀏覽器引擎進行網頁渲染；做法：提供一個基於 JavaScript 和 WebAssembly 的實驗性瀏覽器引擎",
           "theme": null
         },
         {
@@ -564,9 +604,14 @@
       ],
       "recent_pushes": [
         {
+          "repo": "jjtseng93/buninu",
+          "url": "https://github.com/jjtseng93/buninu",
+          "pushed_at": "2026-12-27T13:52:38Z"
+        },
+        {
           "repo": "jjtseng93/buninu-browser",
           "url": "https://github.com/jjtseng93/buninu-browser",
-          "pushed_at": "2026-12-26T17:15:40Z"
+          "pushed_at": "2026-12-27T13:10:18Z"
         },
         {
           "repo": "jjtseng93/buninu-linux",
@@ -574,7 +619,7 @@
           "pushed_at": "2026-12-24T15:37:52Z"
         }
       ],
-      "summary_zh": "@jjtseng93 本週更新倉庫 「buninu」、「buninu-browser」、「buninu-linux」。"
+      "summary_zh": "@jjtseng93 本週更新倉庫 「flea-qml」、「buninu-browser」、「buninu」、「buninu-linux」。"
     },
     {
       "login": "kaneyxx",
@@ -604,6 +649,26 @@
       "login": "keanu77",
       "profile_url": "https://github.com/keanu77",
       "repos": [
+        {
+          "name": "AIskillsintro",
+          "url": "https://github.com/keanu77/AIskillsintro",
+          "created_at": "2026-03-01T11:24:01Z",
+          "pushed_at": "2026-12-28T07:47:42Z",
+          "is_new": false,
+          "recently_pushed": true,
+          "intro_zh": "問題：無法快速找到合適的 Agent Skills 及其安裝指令；做法：整理並分類多來源的技能，提供搜尋與篩選功能",
+          "theme": "生成式 AI／LLM"
+        },
+        {
+          "name": "antidopingplatform",
+          "url": "https://github.com/keanu77/antidopingplatform",
+          "created_at": "2025-08-22T12:11:04Z",
+          "pushed_at": "2026-12-28T06:26:07Z",
+          "is_new": false,
+          "recently_pushed": true,
+          "intro_zh": "問題：使用者無法快速查詢運動禁藥案例及相關處分；做法：提供國際案例搜尋與資料庫分析功能",
+          "theme": "藥學／藥品資訊"
+        },
         {
           "name": "review.sportsmedicine",
           "url": "https://github.com/keanu77/review.sportsmedicine",
@@ -641,28 +706,8 @@
           "pushed_at": "2026-12-26T11:57:04Z",
           "is_new": false,
           "recently_pushed": true,
-          "intro_zh": "問題：說明不足，看不出具體痛點；做法：模型相關工具或實驗說明不足",
+          "intro_zh": "問題：膝關節解剖不易從平面圖理解；做法：由標本 MRI 分割建立右膝 16 個構造的 3D 模型與檢視器，可旋轉、分層、點選看中英文名稱，供解剖教學。",
           "theme": null
-        },
-        {
-          "name": "antidopingplatform",
-          "url": "https://github.com/keanu77/antidopingplatform",
-          "created_at": "2025-08-22T12:11:04Z",
-          "pushed_at": "2026-12-24T16:41:20Z",
-          "is_new": false,
-          "recently_pushed": true,
-          "intro_zh": "問題：使用者無法快速查詢運動禁藥案例及相關處分；做法：提供國際案例搜尋與資料庫分析功能",
-          "theme": "藥學／藥品資訊"
-        },
-        {
-          "name": "AIskillsintro",
-          "url": "https://github.com/keanu77/AIskillsintro",
-          "created_at": "2026-03-01T11:24:01Z",
-          "pushed_at": "2026-12-21T06:57:23Z",
-          "is_new": false,
-          "recently_pushed": true,
-          "intro_zh": "問題：無法快速找到合適的 Agent Skills 及其安裝指令；做法：整理並分類多來源的技能，提供搜尋與篩選功能",
-          "theme": "生成式 AI／LLM"
         }
       ],
       "recent_pushes": [
@@ -682,7 +727,7 @@
           "pushed_at": "2026-12-24T15:23:16Z"
         }
       ],
-      "summary_zh": "@keanu77 本週更新倉庫 「review.sportsmedicine」、「professional-sports-injury-atlas」、「shoulder-imaging-course」、「3D_anatomy_model」、「antidopingplatform」 等 6 個。"
+      "summary_zh": "@keanu77 本週更新倉庫 「AIskillsintro」、「antidopingplatform」、「review.sportsmedicine」、「professional-sports-injury-atlas」、「shoulder-imaging-course」 等 6 個。"
     },
     {
       "login": "kenkao0127-droid",
@@ -695,7 +740,7 @@
           "pushed_at": "2026-12-23T01:14:07Z",
           "is_new": true,
           "recently_pushed": true,
-          "intro_zh": "問題：說明未寫具體痛點；做法：成美診所｜高醫師門診衛教：長效（基礎）胰島素居家調整指南（2 × 3 簡易法則）",
+          "intro_zh": "問題：第二型糖尿病病人在家調整長效胰島素時缺少簡單規則；做法：以「2 × 3 簡易法則」寫成的門診衛教網頁，可離線閱讀與 A4 列印。",
           "theme": null
         },
         {
@@ -731,7 +776,7 @@
           "name": "crs-knowledge-base",
           "url": "https://github.com/odafeng/crs-knowledge-base",
           "created_at": "2026-04-29T16:35:18Z",
-          "pushed_at": "2026-12-28T02:11:32Z",
+          "pushed_at": "2026-12-28T05:17:24Z",
           "is_new": false,
           "recently_pushed": true,
           "intro_zh": "問題：臨床醫師在短時間內無法快速查詢大腸直腸外科的關鍵文獻；做法：搭載 AI Agent 自動文獻追蹤系統，快速檢索資料",
@@ -782,23 +827,53 @@
       "profile_url": "https://github.com/philia81301-commits",
       "repos": [
         {
+          "name": "obesity-education-clinic",
+          "url": "https://github.com/philia81301-commits/obesity-education-clinic",
+          "created_at": "2026-08-21T21:30:16Z",
+          "pushed_at": "2026-12-28T08:30:40Z",
+          "is_new": false,
+          "recently_pushed": true,
+          "intro_zh": "問題：說明未寫具體痛點；做法：教育／診所相關的命令列工具",
+          "theme": "臨床指引／路徑"
+        },
+        {
           "name": "weight-clinic-game",
           "url": "https://github.com/philia81301-commits/weight-clinic-game",
           "created_at": "2026-12-25T02:06:23Z",
           "pushed_at": "2026-12-25T02:06:29Z",
           "is_new": true,
           "recently_pushed": true,
-          "intro_zh": "問題：說明未寫具體痛點；做法：減重門診模擬：互動看診練習",
+          "intro_zh": "問題：減重門診的評估、用藥與追蹤決策需要練習；做法：以五位去識別個案做互動看診練習，每一步選擇都附回饋與學習重點。",
           "theme": "臨床指引／路徑"
         }
       ],
       "recent_pushes": [],
-      "summary_zh": "@philia81301-commits 本週新建公開倉庫 「weight-clinic-game」。"
+      "summary_zh": "@philia81301-commits 本週新建公開倉庫 「weight-clinic-game」；更新倉庫 「obesity-education-clinic」。"
     },
     {
       "login": "shin13",
       "profile_url": "https://github.com/shin13",
       "repos": [
+        {
+          "name": "yt-archive-kit",
+          "url": "https://github.com/shin13/yt-archive-kit",
+          "created_at": "2026-08-28T01:26:54Z",
+          "pushed_at": "2026-12-28T17:31:05Z",
+          "is_new": false,
+          "recently_pushed": true,
+          "intro_zh": "問題：說明不足，看不出具體痛點；做法：封存資料相關工具或實驗說明不足",
+          "theme": null
+        },
+        {
+          "name": "homebrew-tap",
+          "url": "https://github.com/shin13/homebrew-tap",
+          "created_at": "2026-12-28T17:04:01Z",
+          "pushed_at": "2026-12-28T17:18:21Z",
+          "is_new": true,
+          "recently_pushed": true,
+          "intro_zh": "問題：macOS 使用者需要方便安裝作者的 App 與命令列工具；做法：Homebrew tap。",
+          "theme": null
+        },
         {
           "name": "nhi-knowledge-extractor",
           "url": "https://github.com/shin13/nhi-knowledge-extractor",
@@ -817,7 +892,7 @@
           "pushed_at": "2026-12-23T03:12:50Z"
         }
       ],
-      "summary_zh": "@shin13 本週更新倉庫 「nhi-knowledge-extractor」。"
+      "summary_zh": "@shin13 本週新建公開倉庫 「homebrew-tap」；更新倉庫 「yt-archive-kit」、「nhi-knowledge-extractor」。"
     },
     {
       "login": "soanseng",
@@ -896,11 +971,21 @@
           "name": "medical-journal-daily-agent",
           "url": "https://github.com/t0mst0ne/medical-journal-daily-agent",
           "created_at": "2026-07-27T13:36:55Z",
-          "pushed_at": "2026-12-27T08:28:51Z",
+          "pushed_at": "2026-12-28T09:31:10Z",
           "is_new": false,
           "recently_pushed": true,
           "intro_zh": "問題：無法及時獲取最新醫學期刊文獻摘要；做法：自動抓取 RSS 並翻譯摘要推送至 Telegram",
           "theme": "文獻／臨床試驗"
+        },
+        {
+          "name": "dementia-uptodate",
+          "url": "https://github.com/t0mst0ne/dementia-uptodate",
+          "created_at": "2026-04-18T13:50:47Z",
+          "pushed_at": "2026-12-28T05:42:02Z",
+          "is_new": false,
+          "recently_pushed": true,
+          "intro_zh": "問題：無法即時獲取失智症相關的最新研究與臨床試驗資訊；做法：自動彙整並發布每週報告至 GitHub Wiki",
+          "theme": null
         },
         {
           "name": "Dementia_education",
@@ -909,7 +994,7 @@
           "pushed_at": "2026-12-22T14:08:41Z",
           "is_new": false,
           "recently_pushed": true,
-          "intro_zh": "問題：說明不足，看不出具體痛點；做法：失智／教育相關工具或實驗說明不足",
+          "intro_zh": "問題：阿茲海默病與失智症的新診斷工具不易用白話理解；做法：15 集互動網頁衛教，涵蓋成因、Amyloid PET、p-tau217 血液篩檢等主題。",
           "theme": null
         },
         {
@@ -921,16 +1006,6 @@
           "recently_pushed": true,
           "intro_zh": "問題：個人頁面，沒有單一待解問題；做法：作品集站，沒有可單獨說明的做法",
           "theme": "個人網站／部落格"
-        },
-        {
-          "name": "dementia-uptodate",
-          "url": "https://github.com/t0mst0ne/dementia-uptodate",
-          "created_at": "2026-04-18T13:50:47Z",
-          "pushed_at": "2026-12-21T04:55:43Z",
-          "is_new": false,
-          "recently_pushed": true,
-          "intro_zh": "問題：無法即時獲取失智症相關的最新研究與臨床試驗資訊；做法：自動彙整並發布每週報告至 GitHub Wiki",
-          "theme": null
         }
       ],
       "recent_pushes": [
@@ -945,7 +1020,7 @@
           "pushed_at": "2026-12-22T14:05:56Z"
         }
       ],
-      "summary_zh": "@t0mst0ne 本週更新倉庫 「medical-journal-daily-agent」、「Dementia_education」、「t0mst0ne.github.io」、「dementia-uptodate」。"
+      "summary_zh": "@t0mst0ne 本週更新倉庫 「medical-journal-daily-agent」、「dementia-uptodate」、「Dementia_education」、「t0mst0ne.github.io」。"
     },
     {
       "login": "TLAN1012",
@@ -955,7 +1030,7 @@
           "name": "NHI-Rules",
           "url": "https://github.com/TLAN1012/NHI-Rules",
           "created_at": "2026-07-29T06:34:53Z",
-          "pushed_at": "2026-12-28T04:08:49Z",
+          "pushed_at": "2026-12-28T07:11:01Z",
           "is_new": false,
           "recently_pushed": true,
           "intro_zh": "問題：查詢健保政策時無法快速找到所需的給付規定；做法：提供逐條給付規定全文查詢與自動更新機制",
@@ -1067,7 +1142,7 @@
           "name": "muse-dragon-pet-adventure-saga",
           "url": "https://github.com/u9401066/muse-dragon-pet-adventure-saga",
           "created_at": "2026-12-24T12:52:35Z",
-          "pushed_at": "2026-12-28T04:09:42Z",
+          "pushed_at": "2026-12-28T16:31:53Z",
           "is_new": true,
           "recently_pushed": true,
           "intro_zh": "問題：說明不足，看不出具體痛點；做法：拖曳相關工具或實驗說明不足",
@@ -1077,7 +1152,7 @@
           "name": "pubmed-search-mcp",
           "url": "https://github.com/u9401066/pubmed-search-mcp",
           "created_at": "2025-12-02T13:44:15Z",
-          "pushed_at": "2026-12-27T10:30:58Z",
+          "pushed_at": "2026-12-28T16:21:11Z",
           "is_new": false,
           "recently_pushed": true,
           "intro_zh": "問題：研究人員在多來源文獻搜尋時缺乏有效工具；做法：提供多來源資料庫的智能文獻搜尋與分析功能",
@@ -1158,12 +1233,12 @@
         {
           "repo": "u9401066/muse-dragon-pet-adventure-saga",
           "url": "https://github.com/u9401066/muse-dragon-pet-adventure-saga",
-          "pushed_at": "2026-12-27T04:54:34Z"
+          "pushed_at": "2026-12-27T05:51:51Z"
         },
         {
           "repo": "u9401066/pubmed-search-mcp",
           "url": "https://github.com/u9401066/pubmed-search-mcp",
-          "pushed_at": "2026-12-26T16:22:06Z"
+          "pushed_at": "2026-12-28T14:34:35Z"
         }
       ],
       "summary_zh": "@u9401066 本週新建公開倉庫 「muse-dragon-pet-adventure-saga」；更新倉庫 「pubmed-search-mcp」、「scrapyard-harness」、「Barotrauma-CrewWorkPriorities」、「scrapyard-orca-adapter」、「nsforge-lean4-bridge」 等 8 個。"
@@ -1191,16 +1266,6 @@
           "recently_pushed": true,
           "intro_zh": "問題：無法有效解析實驗室和影像報告中的數據；做法：建立正則表達式模式目錄以提取和計算數值",
           "theme": null
-        },
-        {
-          "name": "md-viewer",
-          "url": "https://github.com/Yuchunchen/md-viewer",
-          "created_at": "2026-12-21T11:45:56Z",
-          "pushed_at": "2026-12-21T16:28:59Z",
-          "is_new": true,
-          "recently_pushed": true,
-          "intro_zh": "問題：說明未寫具體痛點；做法：Windows／Markdown／檢視器／瀏覽器相關工具",
-          "theme": null
         }
       ],
       "recent_pushes": [
@@ -1215,7 +1280,7 @@
           "pushed_at": "2026-12-22T22:19:44Z"
         }
       ],
-      "summary_zh": "@Yuchunchen 本週新建公開倉庫 「md-viewer」；更新倉庫 「hospital-lab-viewer」、「hospital-lab-patterns」。"
+      "summary_zh": "@Yuchunchen 本週更新倉庫 「hospital-lab-viewer」、「hospital-lab-patterns」。"
     }
   ],
   "skipped": [],
@@ -1231,6 +1296,15 @@
       ]
     },
     {
+      "login": "philia81301-commits",
+      "profile_url": "https://github.com/philia81301-commits",
+      "text_zh": "新建 臨床指引／路徑「weight-clinic-game」；更新了 臨床指引／路徑「obesity-education-clinic」",
+      "repo_names": [
+        "obesity-education-clinic",
+        "weight-clinic-game"
+      ]
+    },
+    {
       "login": "u9401066",
       "profile_url": "https://github.com/u9401066",
       "text_zh": "更新了 文獻／臨床試驗「pubmed-search-mcp」、急診／急重症「Barotrauma-CrewWorkPriorities」、臨床指引／路徑「rootcause-mcp」 等 4 個",
@@ -1242,21 +1316,22 @@
       ]
     },
     {
-      "login": "philia81301-commits",
-      "profile_url": "https://github.com/philia81301-commits",
-      "text_zh": "新建 臨床指引／路徑「weight-clinic-game」",
+      "login": "keanu77",
+      "profile_url": "https://github.com/keanu77",
+      "text_zh": "更新了 藥學／藥品資訊「antidopingplatform」、臨床指引／路徑「review.sportsmedicine」、醫學影像／放射「shoulder-imaging-course」",
       "repo_names": [
-        "weight-clinic-game"
+        "antidopingplatform",
+        "review.sportsmedicine",
+        "shoulder-imaging-course"
       ]
     },
     {
-      "login": "keanu77",
-      "profile_url": "https://github.com/keanu77",
-      "text_zh": "更新了 臨床指引／路徑「review.sportsmedicine」、醫學影像／放射「shoulder-imaging-course」、藥學／藥品資訊「antidopingplatform」",
+      "login": "htlin222",
+      "profile_url": "https://github.com/htlin222",
+      "text_zh": "更新了 臨床指引／路徑「meta-pipe」、腫瘤／血液相關「lin-hsiehting」",
       "repo_names": [
-        "review.sportsmedicine",
-        "shoulder-imaging-course",
-        "antidopingplatform"
+        "meta-pipe",
+        "lin-hsiehting"
       ]
     },
     {
@@ -1277,22 +1352,6 @@
       ]
     },
     {
-      "login": "erichuang777777",
-      "profile_url": "https://github.com/erichuang777777",
-      "text_zh": "更新了 腫瘤／血液相關「2026_NTUCC_breastcacner_island」",
-      "repo_names": [
-        "2026_NTUCC_breastcacner_island"
-      ]
-    },
-    {
-      "login": "htlin222",
-      "profile_url": "https://github.com/htlin222",
-      "text_zh": "更新了 腫瘤／血液相關「lin-hsiehting」",
-      "repo_names": [
-        "lin-hsiehting"
-      ]
-    },
-    {
       "login": "shin13",
       "profile_url": "https://github.com/shin13",
       "text_zh": "更新了 健保／編碼與申報「nhi-knowledge-extractor」",
@@ -1306,6 +1365,14 @@
       "text_zh": "更新了 文獻／臨床試驗「medical-journal-daily-agent」",
       "repo_names": [
         "medical-journal-daily-agent"
+      ]
+    },
+    {
+      "login": "tsaiid",
+      "profile_url": "https://github.com/tsaiid",
+      "text_zh": "更新了 醫學影像／放射「structured-reporting-web-tools」",
+      "repo_names": [
+        "structured-reporting-web-tools"
       ]
     }
   ],

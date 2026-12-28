@@ -189,22 +189,42 @@ STANDOUTS = [
 ]
 
 # 最近一次人工更新（月掃）挑出的新作品；週報重建時保留
-RECENT = ("2026-10-11", "2026-11-12", [
-    ("TLAN1012/clinic-phrases", "門診病歷片語一鍵複製、可加民國日期前綴，自訂片語只存瀏覽器本機。"),
-    ("odafeng/talk-qa-assistant", "線上演講 Q&A 助手：先用判斷型 API 在 0.2 秒內決定「是不是提問」，只有新問題才交給大模型寫口語稿並附論文與投影片頁碼。"),
-    ("u9401066/medqa-bench", "本地 LLM 醫學問答評測：固定題庫版本與 SHA-256、可續跑、輸出 Wilson CI、McNemar 與配對 bootstrap，連 VRAM 與耗能都記錄。"),
-    ("shin13/ed-gateway", "急診檢傷前的結構化陳述收集：版本控管的警訊篩檢、保留出處、append-only 事件紀錄，產出可給護理審閱的草稿。"),
-    ("zinojeng/dka-case-academic-research", "以單一去識別 DKA 個案分題做文獻研究，產出免登入的床邊判讀教學網站，含胰島素算術核對。"),
-    ("htlin222/cvvh-circuit-motion-design", "依實機設定做 CVVH 管路動態解說、互動示意圖與 3D 模型，床邊衛教與教學可直接用。"),
-    ("drpwchen/nursing-report-tutor", "把護理部評分表與範例寫成 AI 技能檔帶新人寫報告；引用核對交給固定的程式，不交給模型。"),
-    ("drpwchen/urology-ai-demo", "故意做亂的結石處置假資料（單位、民國西元、合併儲存格混雜），練習交辦 AI 先盤點再分析。"),
-    ("t0mst0ne/ob-zotero-ingest", "Chrome 擴充加本機 Native Host，把學術網頁的書目與全文寫進 Obsidian，可選整合 Zotero。"),
-    ("erichuang777777/breast-guideline-mcp", "乳癌指引的 Streamable HTTP MCP，接 Open WebUI；程式公開、指引資料留在本機。"),
+RECENT = ("2026-11-12", "2026-12-29", [
+    ("TLAN1012/SeeUrMeds", "Chrome 擴充：醫師開健保雲端藥歷時，側欄列出每顆藥的外觀照、形狀、顏色與刻字，病人說「白色圓圓那顆」也能當場對上；另把跨院所檢驗歸類畫趨勢圖。★10。"),
+    ("htlin222/ebm-agent", "不綁定模型的實證醫學 5A 代理人：串接 PubMed 與 ClinicalTrials.gov，統計交給程式計算，設醫師確認中斷點與防幻覺檢查，輸出醫師版與病人版報告。★8。"),
+    ("htlin222/trial-to-slides", "把一篇臨床試驗論文轉成可編輯的會議風格 PPTX 期刊簡報，附繁中講稿；圖表標出處，並核對人數與百分比。★8。"),
+    ("htlin222/trial-sequential-analysis-skill", "試驗序貫分析（TSA）的 R 套件、命令列與 AI 技能：從 PubMed 檢索、資料驗證到監測邊界、所需資訊量、圖表與稿件，結果可重現。"),
+    ("htlin222/prospero-registration-skill", "從一個 data.toml 完成 PROSPERO 系統性回顧註冊草稿：離線檢查、產生計畫書與檢索策略 PDF、透過 API 填表，不會自動送出；另有 INPLASY 與 OSF 版本。"),
+    ("htlin222/qa-aegis", "幫醫師準備演講後問答的 Claude skill：地毯式列出可能問題、模擬提問者先問 AI 會得到的答案，產出網頁、PPTX 與 A4 隨身頁。"),
+    ("b0807249/med-info-triage-kit", "藥師文獻分流：純前端查 PubMed 近期新文獻，在瀏覽器去重、隔離撤稿與無摘要條目，再產生交給 AI 的交辦包；另有完全離線單檔版。"),
+    ("liyoungc/PII-guard-mac", "Mac 選單列 App：本機模型找出繁中文件（如病人安全事件報告）裡的人名並改成○，寫入前人工確認，保留原文件格式。"),
+    ("odafeng/explanation-to-chart", "把醫師口頭向病人的說明整理成可貼入病歷的繁中紀錄；原文沒有的內容標「待確認」，不補寫。"),
+    ("keanu77/3D_anatomy_camera", "瀏覽器以鏡頭追蹤頭、手與身體，讓 3D 骨骼、肌肉與神經跟著動作，影像不上傳，供解剖學習。"),
+    ("kenkao0127-droid/chengmei-basal-insulin-guide", "長效（基礎）胰島素居家調整的門診衛教網頁，以「2 × 3 簡易法則」說明，可離線閱讀與 A4 列印。"),
+    ("philia81301-commits/weight-clinic-game", "減重門診互動看診練習：五位去識別個案，從初診評估、選藥到追蹤加量，每一步選擇都附回饋。"),
 ])
+
+# 本期更新統整（人工整理）；週報重建時保留
+SYNTHESIS = {
+    "period": ("2026-11-12", "2026-12-29"),
+    "lead": "這段期間名冊（主表 51 位＋其他收錄 2 位）有 22 個帳號新開 59 個非 fork repo；clinical-tools 已收錄作者（不含名冊醫師）另有 64 個帳號新開 491 個。名冊新作裡和臨床或研究直接相關的約二十個，其餘多是 AI 開發工具、課程筆記與小遊戲。",
+    "themes": [
+        ("實證醫學與系統性回顧的整套流程", "htlin222 一次補齊從提問、評讀、試驗序貫分析、註冊（PROSPERO／INPLASY／OSF）、試驗簡報到演講問答準備的工具；b0807249 做藥師文獻分流。研究流程正在被拆成可重跑、可交給 AI 代理執行的步驟。"),
+        ("AI 交給程式把關", "多個作品把去重、撤稿偵測、統計計算、引用核對交給固定程式，模型只負責理解與撰寫，並保留人工確認點（ebm-agent、med-info-triage-kit、PII-guard-mac、explanation-to-chart）。"),
+        ("健保雲端與診間現場", "SeeUrMeds 在健保雲端藥歷側欄顯示藥品外觀與跨院檢驗趨勢，延續「不改 HIS、用瀏覽器擴充補功能」的做法。"),
+        ("衛教、教學與病人引導", "長效胰島素居家調整衛教、減重門診模擬看診、急診 3D 帶路、失智症白話衛教、CPB 與肺移植筆記、3D 解剖鏡頭與膝關節模型。互動網頁仍是最常見的形式。"),
+        ("隱私與病歷品質", "PII-guard-mac 在本機去除文件人名；explanation-to-chart 要求病歷只寫實際說過的內容，缺的標「待確認」。"),
+        ("clinical-tools 作者的台灣在地工具", "TFDA 仿單與健保給付查詢、法定傳染病病例定義儀表板、缺血性腦中風病因分型、帕金森每日紀錄、診所診前問卷、眼底影像輔助判讀、長照復能紀錄、護理師排班等，多為純前端或可自架。"),
+    ],
+}
 HOMEPAGES.update({
     "TLAN1012/clinic-phrases": "https://tlan1012.github.io/clinic-phrases/",
     "htlin222/cvvh-circuit-motion-design": "https://htlin222.github.io/cvvh-circuit-motion-design/",
     "zinojeng/dka-case-academic-research": "https://dka-teaching-rounds.zinojeng.workers.dev",
+    "b0807249/med-info-triage-kit": "https://b0807249.github.io/med-info-triage-kit/",
+    "keanu77/3D_anatomy_camera": "https://3danatomycamera.sportsmedicine.tw/",
+    "kenkao0127-droid/chengmei-basal-insulin-guide": "https://kenkao0127-droid.github.io/chengmei-basal-insulin-guide/",
+    "philia81301-commits/weight-clinic-game": "https://philia81301-commits.github.io/weight-clinic-game/",
 })
 
 PATTERNS = [
@@ -268,6 +288,10 @@ def build() -> str:
             f"<li>{link(fn)}" + (f' ・<a href="{esc(HOMEPAGES[fn])}">線上版</a>' if fn in HOMEPAGES else "") + f"<br><span class=\"intro\">{esc(why)}</span></li>"
             for fn, why in rec)
         out.append(f'<section class="card" id="recent"><h2>最近新作（{esc(r0)} → {esc(r1)}）</h2><p class="meta">名冊醫師這段期間新開或大幅更新、值得一看的作品（人工挑選）。</p><ul class="items">{items}</ul></section>')
+    syn = SYNTHESIS
+    s0, s1 = syn["period"]
+    themes = "".join(f"<li><strong>{esc(t)}</strong>：{esc(w)}</li>" for t, w in syn["themes"])
+    out.append(f'<section class="card" id="synthesis"><h2>{esc(s0)} → {esc(s1)} 更新統整</h2><p>{esc(syn["lead"])}</p><ul class="items">{themes}</ul></section>')
     rows = "".join(f"<tr><td>{esc(n)}</td><td>{cnt[n]}</td><td>{len(auth[n])}</td></tr>" for n, _ in sorted(CLUSTERS, key=lambda x: -cnt[x[0]]))
     out.append(f'<section class="card" id="direction"><h2>一、大家努力的方向</h2><p class="meta">共 {accounts} 個帳號、{total} 個 repo；排除遊戲、投資、作業、個人站與內容空白者後，約 {kept} 個臨床相關。</p>'
                f'<div class="tbl"><table><thead><tr><th>類別</th><th>repo</th><th>作者</th></tr></thead><tbody>{rows}</tbody></table></div>'
@@ -318,7 +342,7 @@ ul.items,ol.items{{margin:.3rem 0 0;padding-left:1.15rem}}.items li{{margin:.45r
 @media(max-width:600px){{body{{font-size:15px}}header.hero h1{{font-size:1.25rem}}nav.toc a{{font-size:.78rem;padding:.15rem .55rem}}}}
 </style></head><body>
 <header class="hero"><div class="wrap"><h1>名冊整體分析</h1><p>大家在解決什麼問題、哪些輪子被重複造、哪些成果可以直接用</p><p class="meta" style="color:#fff;opacity:.85">資料時間：{gen}</p></div></header>
-<div class="wrap"><nav class="toc"><a href="./index.html">← 回首頁</a><a href="#recent">最近新作</a><a href="#direction">努力方向</a><a href="#dupes">重複造輪子</a><a href="#ready">可直接用</a><a href="#clever">精妙做法</a><a href="#patterns">模式與缺口</a></nav>
+<div class="wrap"><nav class="toc"><a href="./index.html">← 回首頁</a><a href="#recent">最近新作</a><a href="#synthesis">更新統整</a><a href="#direction">努力方向</a><a href="#dupes">重複造輪子</a><a href="#ready">可直接用</a><a href="#clever">精妙做法</a><a href="#patterns">模式與缺口</a></nav>
 {"".join(out)}
 <p class="meta">由 scripts/build_analysis.py 依 docs/data/repos.json 產生；精選清單與評語為人工整理。</p></div></body></html>
 '''

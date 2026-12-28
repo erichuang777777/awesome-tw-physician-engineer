@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-28T04:09:12Z",
-  "generated_at_taipei": "2026-12-28 12:09（台北時間）",
+  "generated_at": "2026-12-28T17:42:33Z",
+  "generated_at_taipei": "2026-12-29 01:42（台北時間）",
   "roster_count": 51,
-  "repo_count": 1084,
+  "repo_count": 1085,
   "privacy_note": "僅列出 @帳號 與公開倉庫名稱／網址／說明；不含真實姓名、院所或 commit 內容。",
   "accounts": [
     {
@@ -19,9 +19,24 @@
           "topics": [],
           "language": "HTML",
           "stars": 0,
-          "pushed_at": "2026-12-28T04:07:41Z",
+          "pushed_at": "2026-12-28T17:29:56Z",
           "theme": "急診／急重症",
           "intro_zh": "問題：說明未寫具體痛點；做法：急診／急重症速查參考",
+          "intro_source": "heuristic",
+          "intro_thin": true,
+          "archived": false
+        },
+        {
+          "name": "agoodbear.github.io",
+          "full_name": "agoodbear/agoodbear.github.io",
+          "url": "https://github.com/agoodbear/agoodbear.github.io",
+          "description": null,
+          "topics": [],
+          "language": "HTML",
+          "stars": 1,
+          "pushed_at": "2026-12-28T13:20:14Z",
+          "theme": "個人網站／部落格",
+          "intro_zh": "問題：個人頁面，沒有單一待解問題；做法：作品集站，沒有可單獨說明的做法",
           "intro_source": "heuristic",
           "intro_thin": true,
           "archived": false
@@ -43,21 +58,6 @@
           "archived": false
         },
         {
-          "name": "agoodbear.github.io",
-          "full_name": "agoodbear/agoodbear.github.io",
-          "url": "https://github.com/agoodbear/agoodbear.github.io",
-          "description": null,
-          "topics": [],
-          "language": "HTML",
-          "stars": 1,
-          "pushed_at": "2026-12-28T00:23:35Z",
-          "theme": "個人網站／部落格",
-          "intro_zh": "問題：個人頁面，沒有單一待解問題；做法：作品集站，沒有可單獨說明的做法",
-          "intro_source": "heuristic",
-          "intro_thin": true,
-          "archived": false
-        },
-        {
           "name": "er-guide",
           "full_name": "agoodbear/er-guide",
           "url": "https://github.com/agoodbear/er-guide",
@@ -67,9 +67,9 @@
           "stars": 0,
           "pushed_at": "2026-12-27T09:56:57Z",
           "theme": "急診／急重症",
-          "intro_zh": "問題：說明未寫具體痛點；做法：急診3D帶路",
-          "intro_source": "synthesize",
-          "intro_thin": true,
+          "intro_zh": "問題：病人與家屬在急診裡不容易找到要去的地方；做法：急診 3D 帶路網頁，選目的地後逐步指路，附看診流程與候診資訊（測試版）。",
+          "intro_source": "readme_manual",
+          "intro_thin": false,
           "archived": false
         },
         {
@@ -356,9 +356,9 @@
           "stars": 0,
           "pushed_at": "2026-12-11T16:21:01Z",
           "theme": "藥學／藥品資訊",
-          "intro_zh": "問題：說明未寫具體痛點；做法：藥師文獻分流交辦工具：在瀏覽器去重、核對與產生 PubMed 交辦包",
-          "intro_source": "synthesize",
-          "intro_thin": true,
+          "intro_zh": "問題：藥師追新文獻時，直接把 PubMed 結果丟給 AI 容易漏掉撤稿、重複與無摘要條目；做法：純前端工具查 PubMed 近期新文獻，在瀏覽器去重、隔離撤稿並產生交辦包再交給 AI，另有完全離線單檔版。",
+          "intro_source": "readme_manual",
+          "intro_thin": false,
           "archived": false
         },
         {
@@ -1391,9 +1391,9 @@
           "stars": 0,
           "pushed_at": "2026-12-26T09:47:40Z",
           "theme": null,
-          "intro_zh": "問題：說明不足，看不出具體痛點；做法：discovery lab rsi：依名稱推斷的工具／實驗沒有可讀說明",
-          "intro_source": "synthesize",
-          "intro_thin": true,
+          "intro_zh": "問題：自主探索型研究代理的行為不易觀察；做法：模擬代理逐步做實驗、提出主張並通過門檻的儀表板，實驗紀錄存於資料庫（內容為模擬）。",
+          "intro_source": "readme_manual",
+          "intro_thin": false,
           "archived": false
         },
         {
@@ -1478,9 +1478,9 @@
           "stars": 0,
           "pushed_at": "2026-11-24T16:41:38Z",
           "theme": "教育／學習資源",
-          "intro_zh": "問題：說明未寫具體痛點；做法：因果推論的百年系譜：丁鵬《A First Course in Causal",
-          "intro_source": "synthesize",
-          "intro_thin": true,
+          "intro_zh": "問題：因果推論方法的發展脈絡不易掌握；做法：以 12 篇奠基文獻做成互動演化圖譜。",
+          "intro_source": "readme_manual",
+          "intro_thin": false,
           "archived": false
         },
         {
@@ -2167,7 +2167,7 @@
           "topics": [],
           "language": null,
           "stars": 0,
-          "pushed_at": "2026-12-27T12:32:46Z",
+          "pushed_at": "2026-12-28T12:33:07Z",
           "theme": null,
           "intro_zh": "問題：校園公開活動散在官網，不好訂閱進行事曆；做法：從活動 API 篩出對外開放場次，輸出可訂閱的 .ics",
           "intro_source": "readme_manual",
@@ -2313,6 +2313,56 @@
       "error": null,
       "repos": [
         {
+          "name": "lecture-to-notes",
+          "full_name": "drpwchen/lecture-to-notes",
+          "url": "https://github.com/drpwchen/lecture-to-notes",
+          "description": "Turn lecture and conference recordings into slide-grounded notes and a synced video + transcript HTML viewer, running locally on your GPU.",
+          "topics": [
+            "claude-code",
+            "faster-whisper",
+            "html-viewer",
+            "lecture-notes",
+            "medical-education",
+            "note-taking",
+            "obsidian",
+            "ocr",
+            "transcription",
+            "whisper"
+          ],
+          "language": "Python",
+          "stars": 131,
+          "pushed_at": "2026-12-28T12:25:24Z",
+          "theme": "生成式 AI／LLM",
+          "intro_zh": "問題：現場錄音無法快速轉換為結構化筆記；做法：將錄音轉換為同步的 HTML 瀏覽器，整合視頻、逐字稿和摘要",
+          "intro_source": "readme_llm",
+          "intro_thin": false,
+          "readme_hash": "7964036a393ed0a7",
+          "archived": false
+        },
+        {
+          "name": "textbook-to-note",
+          "full_name": "drpwchen/textbook-to-note",
+          "url": "https://github.com/drpwchen/textbook-to-note",
+          "description": "Turn your own PDF textbooks into an AI-searchable knowledge base and structured, fully-cited notes — figures included. Local-first, token-frugal.",
+          "topics": [
+            "claude-code",
+            "note-taking",
+            "obsidian",
+            "ocr",
+            "pdf-to-markdown",
+            "rag"
+          ],
+          "language": "Python",
+          "stars": 115,
+          "pushed_at": "2026-12-28T11:59:41Z",
+          "theme": "生成式 AI／LLM",
+          "intro_zh": "問題：無法有效整理和搜尋大量教科書內容；做法：將 PDF 教科書轉換為可搜尋的知識庫和結構化筆記",
+          "intro_source": "readme_llm",
+          "intro_thin": false,
+          "readme_hash": "fa6e04fe638158ee",
+          "archived": false
+        },
+        {
           "name": "ask-your-library",
           "full_name": "drpwchen/ask-your-library",
           "url": "https://github.com/drpwchen/ask-your-library",
@@ -2335,56 +2385,6 @@
           "intro_zh": "問題：說明未寫具體痛點；做法：搜尋筆記／教科書／講義／MCP／伺服器的筆記",
           "intro_source": "synthesize",
           "intro_thin": true,
-          "archived": false
-        },
-        {
-          "name": "textbook-to-note",
-          "full_name": "drpwchen/textbook-to-note",
-          "url": "https://github.com/drpwchen/textbook-to-note",
-          "description": "Turn your own PDF textbooks into an AI-searchable knowledge base and structured, fully-cited notes — figures included. Local-first, token-frugal.",
-          "topics": [
-            "claude-code",
-            "note-taking",
-            "obsidian",
-            "ocr",
-            "pdf-to-markdown",
-            "rag"
-          ],
-          "language": "Python",
-          "stars": 115,
-          "pushed_at": "2026-12-25T07:30:14Z",
-          "theme": "生成式 AI／LLM",
-          "intro_zh": "問題：無法有效整理和搜尋大量教科書內容；做法：將 PDF 教科書轉換為可搜尋的知識庫和結構化筆記",
-          "intro_source": "readme_llm",
-          "intro_thin": false,
-          "readme_hash": "fa6e04fe638158ee",
-          "archived": false
-        },
-        {
-          "name": "lecture-to-notes",
-          "full_name": "drpwchen/lecture-to-notes",
-          "url": "https://github.com/drpwchen/lecture-to-notes",
-          "description": "Turn lecture and conference recordings into slide-grounded notes and a synced video + transcript HTML viewer, running locally on your GPU.",
-          "topics": [
-            "claude-code",
-            "faster-whisper",
-            "html-viewer",
-            "lecture-notes",
-            "medical-education",
-            "note-taking",
-            "obsidian",
-            "ocr",
-            "transcription",
-            "whisper"
-          ],
-          "language": "Python",
-          "stars": 131,
-          "pushed_at": "2026-12-25T05:55:49Z",
-          "theme": "生成式 AI／LLM",
-          "intro_zh": "問題：現場錄音無法快速轉換為結構化筆記；做法：將錄音轉換為同步的 HTML 瀏覽器，整合視頻、逐字稿和摘要",
-          "intro_source": "readme_llm",
-          "intro_thin": false,
-          "readme_hash": "7964036a393ed0a7",
           "archived": false
         },
         {
@@ -2431,9 +2431,9 @@
           "stars": 0,
           "pushed_at": "2026-12-24T02:38:28Z",
           "theme": "生成式 AI／LLM",
-          "intro_zh": "問題：說明不足，看不出具體痛點；做法：生成式 AI／LLM方向工具或實驗說明不足",
-          "intro_source": "synthesize",
-          "intro_thin": true,
+          "intro_zh": "問題：AI 命令列工具的用量與預算不易掌握；做法：顯示用量狀態列、預算防護 hook 與 GO/PACE/STOP 節奏判斷。",
+          "intro_source": "readme_manual",
+          "intro_thin": false,
           "archived": false
         },
         {
@@ -2551,9 +2551,9 @@
           "stars": 0,
           "pushed_at": "2026-12-15T09:55:24Z",
           "theme": "生成式 AI／LLM",
-          "intro_zh": "問題：說明未寫具體痛點；做法：Multi-AI／Claude／Code／Antigravity",
-          "intro_source": "synthesize",
-          "intro_thin": true,
+          "intro_zh": "問題：多個 AI 工具分工缺乏固定流程；做法：串接多個 AI 程式工具的分工 playbook。",
+          "intro_source": "readme_manual",
+          "intro_thin": false,
           "archived": false
         },
         {
@@ -2667,9 +2667,9 @@
           "stars": 0,
           "pushed_at": "2026-11-22T09:41:46Z",
           "theme": "生成式 AI／LLM",
-          "intro_zh": "問題：說明未寫具體痛點；做法：代理人／瀏覽器／Chromium相關工具",
-          "intro_source": "synthesize",
-          "intro_thin": true,
+          "intro_zh": "問題：AI 代理人操作瀏覽器時每次都要重讀頁面，也會和使用者的瀏覽資料混在一起；做法：給代理人專用的 Chromium 設定檔，並把網站操作步驟存成可重用的 recipe。",
+          "intro_source": "readme_manual",
+          "intro_thin": false,
           "archived": false
         },
         {
@@ -3112,6 +3112,22 @@
       "error": null,
       "repos": [
         {
+          "name": "awesome-tw-physician-engineer",
+          "full_name": "erichuang777777/awesome-tw-physician-engineer",
+          "url": "https://github.com/erichuang777777/awesome-tw-physician-engineer",
+          "description": "A curated list of Taiwanese physician-engineers / 收錄有才華的跨界醫師工程師。（很多大神沒有公開repo本專案僅供參考。",
+          "topics": [],
+          "language": "Python",
+          "stars": 5,
+          "pushed_at": "2026-12-28T04:10:35Z",
+          "theme": null,
+          "intro_zh": "問題：臨床醫事人員缺乏展示開發能力的平台；做法：彙整具開發能力的醫師工程師名單與專案連結",
+          "intro_source": "readme_llm",
+          "intro_thin": false,
+          "readme_hash": "4842e3d826cf4e92",
+          "archived": false
+        },
+        {
           "name": "2026_NTUCC_breastcacner_island",
           "full_name": "erichuang777777/2026_NTUCC_breastcacner_island",
           "url": "https://github.com/erichuang777777/2026_NTUCC_breastcacner_island",
@@ -3121,25 +3137,9 @@
           "stars": 0,
           "pushed_at": "2026-12-25T15:40:27Z",
           "theme": "腫瘤／血液相關",
-          "intro_zh": "問題：說明未寫具體痛點；做法：乳癌相關工具；偏腫瘤／血液相關",
-          "intro_source": "synthesize",
-          "intro_thin": true,
-          "archived": false
-        },
-        {
-          "name": "awesome-tw-physician-engineer",
-          "full_name": "erichuang777777/awesome-tw-physician-engineer",
-          "url": "https://github.com/erichuang777777/awesome-tw-physician-engineer",
-          "description": "A curated list of Taiwanese physician-engineers / 收錄有才華的跨界醫師工程師。（很多大神沒有公開repo本專案僅供參考。",
-          "topics": [],
-          "language": "Python",
-          "stars": 5,
-          "pushed_at": "2026-12-21T03:29:08Z",
-          "theme": null,
-          "intro_zh": "問題：臨床醫事人員缺乏展示開發能力的平台；做法：彙整具開發能力的醫師工程師名單與專案連結",
-          "intro_source": "readme_llm",
+          "intro_zh": "問題：乳癌相關內容需要互動式 3D 呈現；做法：WebGL 場景原型與建模、部署規格。",
+          "intro_source": "readme_manual",
           "intro_thin": false,
-          "readme_hash": "4842e3d826cf4e92",
           "archived": false
         },
         {
@@ -3152,9 +3152,9 @@
           "stars": 0,
           "pushed_at": "2026-12-09T09:30:36Z",
           "theme": "教育／學習資源",
-          "intro_zh": "問題：說明未寫具體痛點；做法：醫療／PR-based／論文／分析／繁體相關工具",
-          "intro_source": "synthesize",
-          "intro_thin": true,
+          "intro_zh": "問題：繁中醫學考試基準需要可重現的排行與分析；做法：以 PR 方式提交的排行榜計分與論文分析程式。",
+          "intro_source": "readme_manual",
+          "intro_thin": false,
           "archived": false
         },
         {
@@ -3167,9 +3167,9 @@
           "stars": 0,
           "pushed_at": "2026-12-06T14:04:45Z",
           "theme": null,
-          "intro_zh": "問題：說明未寫具體痛點；做法：排班規則逐條審閱（不含個人資料）",
-          "intro_source": "synthesize",
-          "intro_thin": true,
+          "intro_zh": "問題：排班規則需要逐條確認；做法：排班規則逐條審閱網頁（不含個人資料）。",
+          "intro_source": "readme_manual",
+          "intro_thin": false,
           "archived": false
         },
         {
@@ -3182,9 +3182,9 @@
           "stars": 0,
           "pushed_at": "2026-11-27T04:14:12Z",
           "theme": "腫瘤／血液相關",
-          "intro_zh": "問題：說明未寫具體痛點；做法：乳癌相關工具；偏腫瘤／血液相關",
-          "intro_source": "synthesize",
-          "intro_thin": true,
+          "intro_zh": "問題：乳癌相關內容需要影片形式呈現；做法：影片網站與製作腳本。",
+          "intro_source": "readme_manual",
+          "intro_thin": false,
           "archived": false
         },
         {
@@ -4074,9 +4074,9 @@
           "stars": 0,
           "pushed_at": "2026-11-25T00:59:02Z",
           "theme": null,
-          "intro_zh": "問題：說明不足，看不出具體痛點；做法：平台／DB相關工具或實驗說明不足",
-          "intro_source": "synthesize",
-          "intro_thin": true,
+          "intro_zh": "問題：個人資料想跨平台保存；做法：跨平台個人資料庫的實驗專案。",
+          "intro_source": "readme_manual",
+          "intro_thin": false,
           "archived": false
         },
         {
@@ -4104,9 +4104,9 @@
           "stars": 0,
           "pushed_at": "2026-11-16T09:36:09Z",
           "theme": null,
-          "intro_zh": "問題：說明不足，看不出具體痛點；做法：計算／網路相關工具或實驗說明不足",
-          "intro_source": "synthesize",
-          "intro_thin": true,
+          "intro_zh": "問題：學習電腦網路需要練習素材；做法：電腦網路學習用的練習專案。",
+          "intro_source": "readme_manual",
+          "intro_thin": false,
           "archived": false
         },
         {
@@ -4905,6 +4905,35 @@
       "error": null,
       "repos": [
         {
+          "name": "meta-pipe",
+          "full_name": "htlin222/meta-pipe",
+          "url": "https://github.com/htlin222/meta-pipe",
+          "description": "AI agent-powered end-to-end meta-analysis automation: AI-assisted literature review, screening, extraction, analysis, and manuscript generation for systematic reviews and clinical evidence synthesis",
+          "topics": [
+            "biostatistics",
+            "claude-code",
+            "clinical-research",
+            "clinical-trials",
+            "data-extraction",
+            "evidence-based-medicine",
+            "manuscript-generation",
+            "meta-analysis",
+            "python",
+            "reproducible-research",
+            "research-automation",
+            "systematic-review"
+          ],
+          "language": "HTML",
+          "stars": 196,
+          "pushed_at": "2026-12-28T05:36:09Z",
+          "theme": "臨床指引／路徑",
+          "intro_zh": "問題：進行系統性回顧時，文獻篩選和數據提取過程繁瑣；做法：自動化九階段流程，生成可用的手稿輸出",
+          "intro_source": "readme_llm",
+          "intro_thin": false,
+          "readme_hash": "aea36f6daadd615b",
+          "archived": false
+        },
+        {
           "name": "lin-hsiehting",
           "full_name": "htlin222/lin-hsiehting",
           "url": "https://github.com/htlin222/lin-hsiehting",
@@ -5012,35 +5041,6 @@
           "archived": false
         },
         {
-          "name": "meta-pipe",
-          "full_name": "htlin222/meta-pipe",
-          "url": "https://github.com/htlin222/meta-pipe",
-          "description": "AI agent-powered end-to-end meta-analysis automation: AI-assisted literature review, screening, extraction, analysis, and manuscript generation for systematic reviews and clinical evidence synthesis",
-          "topics": [
-            "biostatistics",
-            "claude-code",
-            "clinical-research",
-            "clinical-trials",
-            "data-extraction",
-            "evidence-based-medicine",
-            "manuscript-generation",
-            "meta-analysis",
-            "python",
-            "reproducible-research",
-            "research-automation",
-            "systematic-review"
-          ],
-          "language": "HTML",
-          "stars": 196,
-          "pushed_at": "2026-12-19T16:21:40Z",
-          "theme": "臨床指引／路徑",
-          "intro_zh": "問題：進行系統性回顧時，文獻篩選和數據提取過程繁瑣；做法：自動化九階段流程，生成可用的手稿輸出",
-          "intro_source": "readme_llm",
-          "intro_thin": false,
-          "readme_hash": "aea36f6daadd615b",
-          "archived": false
-        },
-        {
           "name": "trial-to-slides",
           "full_name": "htlin222/trial-to-slides",
           "url": "https://github.com/htlin222/trial-to-slides",
@@ -5050,9 +5050,9 @@
           "stars": 8,
           "pushed_at": "2026-12-17T23:53:09Z",
           "theme": "文獻／臨床試驗",
-          "intro_zh": "問題：說明未寫具體痛點；做法：試驗／簡報相關工具；偏文獻／臨床試驗",
-          "intro_source": "synthesize",
-          "intro_thin": true,
+          "intro_zh": "問題：期刊俱樂部要把臨床試驗論文做成簡報很花時間；做法：Claude skill 把一篇試驗論文轉成可編輯的會議風格 PPTX，附繁中講稿並核對數據。",
+          "intro_source": "readme_manual",
+          "intro_thin": false,
           "archived": false
         },
         {
@@ -5065,9 +5065,9 @@
           "stars": 0,
           "pushed_at": "2026-12-16T19:56:02Z",
           "theme": null,
-          "intro_zh": "問題：說明不足，看不出具體痛點；做法：CPU相關工具或實驗說明不足",
-          "intro_source": "synthesize",
-          "intro_thin": true,
+          "intro_zh": "問題：說明不足，看不出具體痛點；做法：以 GitHub Actions 做運算的實驗專案。",
+          "intro_source": "readme_manual",
+          "intro_thin": false,
           "archived": false
         },
         {
@@ -5092,9 +5092,9 @@
           "stars": 1,
           "pushed_at": "2026-12-15T10:33:10Z",
           "theme": null,
-          "intro_zh": "問題：說明未寫具體痛點；做法：閱讀工具",
-          "intro_source": "synthesize",
-          "intro_thin": true,
+          "intro_zh": "問題：打字練習素材單調；做法：可自架的打字練習 App，把自己的 EPUB、Markdown 或貼上的文字變成練習，並附間隔重複單字。",
+          "intro_source": "readme_manual",
+          "intro_thin": false,
           "archived": false
         },
         {
@@ -5107,9 +5107,9 @@
           "stars": 0,
           "pushed_at": "2026-12-09T19:06:28Z",
           "theme": null,
-          "intro_zh": "問題：說明未寫具體痛點；做法：英文／Shorts相關工具",
-          "intro_source": "synthesize",
-          "intro_thin": true,
+          "intro_zh": "問題：免疫學內容要做成短影音；做法：英文免疫學 Shorts 製作與雲端算圖流程。",
+          "intro_source": "readme_manual",
+          "intro_thin": false,
           "archived": false
         },
         {
@@ -5130,9 +5130,9 @@
           "stars": 0,
           "pushed_at": "2026-12-09T13:57:12Z",
           "theme": "生成式 AI／LLM",
-          "intro_zh": "問題：說明未寫具體痛點；做法：Register／系統性／流程／INPLASY／資料相關工具",
-          "intro_source": "synthesize",
-          "intro_thin": true,
+          "intro_zh": "問題：INPLASY 註冊送出後不能修改；做法：從一個 data.toml 離線檢查並填寫 INPLASY 表單，只填不送出，供作者自行核對。",
+          "intro_source": "readme_manual",
+          "intro_thin": false,
           "archived": false
         },
         {
@@ -5153,9 +5153,9 @@
           "stars": 0,
           "pushed_at": "2026-12-09T13:57:09Z",
           "theme": "生成式 AI／LLM",
-          "intro_zh": "問題：說明未寫具體痛點；做法：Register／系統性／回顧／OSF／Registries相關工具",
-          "intro_source": "synthesize",
-          "intro_thin": true,
+          "intro_zh": "問題：OSF 系統性回顧註冊表單題目多；做法：從一個 data.toml 以 API 建立 OSF 私人草稿，確認後才註冊。",
+          "intro_source": "readme_manual",
+          "intro_thin": false,
           "archived": false
         },
         {
@@ -5181,9 +5181,9 @@
           "stars": 2,
           "pushed_at": "2026-12-09T07:30:39Z",
           "theme": "生成式 AI／LLM",
-          "intro_zh": "問題：說明未寫具體痛點；做法：搜尋PDFs／Playwright／代理人／技能包的工具",
-          "intro_source": "synthesize",
-          "intro_thin": true,
+          "intro_zh": "問題：系統性回顧在 PROSPERO 註冊要逐項填 45 個欄位；做法：從一個 data.toml 離線檢查、產生計畫書與檢索策略 PDF，透過 API 填入草稿，不會自動送出。",
+          "intro_source": "readme_manual",
+          "intro_thin": false,
           "archived": false
         },
         {
@@ -5196,9 +5196,9 @@
           "stars": 8,
           "pushed_at": "2026-12-08T10:10:47Z",
           "theme": null,
-          "intro_zh": "問題：說明未寫具體痛點；做法：代理人平台",
-          "intro_source": "synthesize",
-          "intro_thin": true,
+          "intro_zh": "問題：臨床問題要走完實證醫學 5A，AI 又容易捏造引用與數字；做法：不綁定模型的 EBM 代理人，統計交給程式，設醫師確認點與防幻覺檢查。",
+          "intro_source": "readme_manual",
+          "intro_thin": false,
           "archived": false
         },
         {
@@ -5243,9 +5243,9 @@
           "stars": 2,
           "pushed_at": "2026-12-06T18:52:28Z",
           "theme": "文獻／臨床試驗",
-          "intro_zh": "問題：說明未寫具體痛點；做法：技能包，用於代理人／分析；偏文獻／臨床試驗",
-          "intro_source": "synthesize",
-          "intro_thin": true,
+          "intro_zh": "問題：統合分析反覆更新會出現之後消失的「顯著」結果，TSA 不易重現；做法：R 套件與命令列從檢索、資料驗證到 TSA 邊界、圖表與稿件一次完成。",
+          "intro_source": "readme_manual",
+          "intro_thin": false,
           "archived": false
         },
         {
@@ -5326,9 +5326,9 @@
           "stars": 0,
           "pushed_at": "2026-11-24T19:11:56Z",
           "theme": null,
-          "intro_zh": "問題：說明未寫具體痛點；做法：PDF／Edge／語音合成／GitHub／Actions相關工具",
-          "intro_source": "synthesize",
-          "intro_thin": true,
+          "intro_zh": "問題：PDF 內容要做成有旁白的講解影片很費工；做法：AI 技能以 Edge TTS 與 GitHub Actions 平行產生 PDF 動態講解影片。",
+          "intro_source": "readme_manual",
+          "intro_thin": false,
           "archived": false
         },
         {
@@ -6189,9 +6189,9 @@
           "stars": 2,
           "pushed_at": "2026-11-13T15:45:31Z",
           "theme": "生成式 AI／LLM",
-          "intro_zh": "問題：說明未寫具體痛點；做法：Aegis（QA 防禦術）是幫醫師準備演講問答（Q&A）的 Claude",
-          "intro_source": "synthesize",
-          "intro_thin": true,
+          "intro_zh": "問題：醫學演講後的提問常先問過 AI，講者不易準備；做法：Claude skill 列出可能問題並模擬 AI 的答案，產出問答準備包，數字附出處。",
+          "intro_source": "readme_manual",
+          "intro_thin": false,
           "archived": false
         },
         {
@@ -7630,6 +7630,7 @@
           "intro_zh": "問題：說明未寫具體痛點；做法：把思考拆成 83 個可以單獨練的動作：319 支頂尖大學公開課影片",
           "intro_source": "synthesize",
           "intro_thin": true,
+          "readme_hash": "38617433c0a10c6b",
           "archived": false
         },
         {
@@ -9798,6 +9799,37 @@
       "error": null,
       "repos": [
         {
+          "name": "flea-qml",
+          "full_name": "jjtseng93/flea-qml",
+          "url": "https://github.com/jjtseng93/flea-qml",
+          "description": "Flea QML is a cross-platform file manager written in Bun JavaScript & QML. It's an unofficial fork of Flea, the fast GUI file manager for Omarchy",
+          "topics": [],
+          "language": "QML",
+          "stars": 3,
+          "pushed_at": "2026-12-28T09:36:25Z",
+          "theme": null,
+          "intro_zh": "問題：需要跨平台的快速檔案管理器；做法：以 Bun JavaScript 與 QML 撰寫的 Flea 非官方分支。",
+          "intro_source": "readme_manual",
+          "intro_thin": false,
+          "archived": false
+        },
+        {
+          "name": "buninu-browser",
+          "full_name": "jjtseng93/buninu-browser",
+          "url": "https://github.com/jjtseng93/buninu-browser",
+          "description": "Buninu Browser is a browser engine written in JavaScript and WebAssembly for Bun.",
+          "topics": [],
+          "language": "JavaScript",
+          "stars": 9,
+          "pushed_at": "2026-12-28T09:18:13Z",
+          "theme": null,
+          "intro_zh": "問題：無法使用通用的瀏覽器引擎進行網頁渲染；做法：提供一個基於 JavaScript 和 WebAssembly 的實驗性瀏覽器引擎",
+          "intro_source": "readme_llm",
+          "intro_thin": false,
+          "readme_hash": "4c05113cc3fd8e60",
+          "archived": false
+        },
+        {
           "name": "buninu",
           "full_name": "jjtseng93/buninu",
           "url": "https://github.com/jjtseng93/buninu",
@@ -9811,22 +9843,6 @@
           "intro_source": "readme_llm",
           "intro_thin": false,
           "readme_hash": "43f665cd089a531d",
-          "archived": false
-        },
-        {
-          "name": "buninu-browser",
-          "full_name": "jjtseng93/buninu-browser",
-          "url": "https://github.com/jjtseng93/buninu-browser",
-          "description": "Buninu Browser is a browser engine written in JavaScript and WebAssembly for Bun.",
-          "topics": [],
-          "language": "JavaScript",
-          "stars": 9,
-          "pushed_at": "2026-12-27T13:10:17Z",
-          "theme": null,
-          "intro_zh": "問題：無法使用通用的瀏覽器引擎進行網頁渲染；做法：提供一個基於 JavaScript 和 WebAssembly 的實驗性瀏覽器引擎",
-          "intro_source": "readme_llm",
-          "intro_thin": false,
-          "readme_hash": "4c05113cc3fd8e60",
           "archived": false
         },
         {
@@ -9855,9 +9871,9 @@
           "stars": 0,
           "pushed_at": "2026-12-20T04:25:01Z",
           "theme": null,
-          "intro_zh": "問題：說明未寫具體痛點；做法：驅動／Bun相關工具",
-          "intro_source": "synthesize",
-          "intro_thin": true,
+          "intro_zh": "問題：想在 JavaScript 環境使用 Rust 編譯器；做法：以 Bun 驅動的 Rust 編譯器 TypeScript 移植。",
+          "intro_source": "readme_manual",
+          "intro_thin": false,
           "archived": false
         },
         {
@@ -9874,21 +9890,6 @@
           "intro_source": "readme_llm",
           "intro_thin": false,
           "readme_hash": "01bf8ffee5e09ad4",
-          "archived": false
-        },
-        {
-          "name": "flea-qml",
-          "full_name": "jjtseng93/flea-qml",
-          "url": "https://github.com/jjtseng93/flea-qml",
-          "description": "Flea QML is a cross-platform file manager written in Bun JavaScript & QML. It's an unofficial fork of Flea, the fast GUI file manager for Omarchy",
-          "topics": [],
-          "language": "QML",
-          "stars": 3,
-          "pushed_at": "2026-12-01T14:56:03Z",
-          "theme": null,
-          "intro_zh": "問題：說明不足，看不出具體痛點；做法：flea qml：依名稱推斷的工具／實驗沒有可讀說明",
-          "intro_source": "synthesize",
-          "intro_thin": true,
           "archived": false
         },
         {
@@ -10536,6 +10537,59 @@
       "error": null,
       "repos": [
         {
+          "name": "AIskillsintro",
+          "full_name": "keanu77/AIskillsintro",
+          "url": "https://github.com/keanu77/AIskillsintro",
+          "description": "Claude Code Skills 目錄：可搜尋、分類瀏覽的 Agent Skills 導覽站，整理 Anthropic 官方與社群來源",
+          "topics": [
+            "agent-skills",
+            "anthropic",
+            "catalog",
+            "claude-code",
+            "nextjs",
+            "tailwindcss",
+            "typescript"
+          ],
+          "language": "TypeScript",
+          "stars": 5,
+          "pushed_at": "2026-12-28T07:47:42Z",
+          "theme": "生成式 AI／LLM",
+          "intro_zh": "問題：無法快速找到合適的 Agent Skills 及其安裝指令；做法：整理並分類多來源的技能，提供搜尋與篩選功能",
+          "intro_source": "readme_llm",
+          "intro_thin": false,
+          "readme_hash": "639b74e5f7617282",
+          "archived": false
+        },
+        {
+          "name": "antidopingplatform",
+          "full_name": "keanu77/antidopingplatform",
+          "url": "https://github.com/keanu77/antidopingplatform",
+          "description": "繁體中文運動禁藥教育工具：台灣西藥成分查詢、案例搜尋、TUE 情境與角色學習。Traditional Chinese anti-doping education and medicine lookup.",
+          "topics": [
+            "anti-doping",
+            "athlete-education",
+            "case-database",
+            "cloudflare-pages",
+            "cloudflare-workers",
+            "data-visualization",
+            "drug-information",
+            "medical-education",
+            "react",
+            "sports-medicine",
+            "traditional-chinese",
+            "tue"
+          ],
+          "language": "JavaScript",
+          "stars": 11,
+          "pushed_at": "2026-12-28T06:26:07Z",
+          "theme": "藥學／藥品資訊",
+          "intro_zh": "問題：使用者無法快速查詢運動禁藥案例及相關處分；做法：提供國際案例搜尋與資料庫分析功能",
+          "intro_source": "readme_llm",
+          "intro_thin": false,
+          "readme_hash": "298a9d9260f0d8b3",
+          "archived": false
+        },
+        {
           "name": "review.sportsmedicine",
           "full_name": "keanu77/review.sportsmedicine",
           "url": "https://github.com/keanu77/review.sportsmedicine",
@@ -10625,62 +10679,9 @@
           "stars": 0,
           "pushed_at": "2026-12-26T11:57:04Z",
           "theme": null,
-          "intro_zh": "問題：說明不足，看不出具體痛點；做法：模型相關工具或實驗說明不足",
-          "intro_source": "synthesize",
-          "intro_thin": true,
-          "archived": false
-        },
-        {
-          "name": "antidopingplatform",
-          "full_name": "keanu77/antidopingplatform",
-          "url": "https://github.com/keanu77/antidopingplatform",
-          "description": "繁體中文運動禁藥教育工具：台灣西藥成分查詢、案例搜尋、TUE 情境與角色學習。Traditional Chinese anti-doping education and medicine lookup.",
-          "topics": [
-            "anti-doping",
-            "athlete-education",
-            "case-database",
-            "cloudflare-pages",
-            "cloudflare-workers",
-            "data-visualization",
-            "drug-information",
-            "medical-education",
-            "react",
-            "sports-medicine",
-            "traditional-chinese",
-            "tue"
-          ],
-          "language": "JavaScript",
-          "stars": 11,
-          "pushed_at": "2026-12-24T16:41:20Z",
-          "theme": "藥學／藥品資訊",
-          "intro_zh": "問題：使用者無法快速查詢運動禁藥案例及相關處分；做法：提供國際案例搜尋與資料庫分析功能",
-          "intro_source": "readme_llm",
+          "intro_zh": "問題：膝關節解剖不易從平面圖理解；做法：由標本 MRI 分割建立右膝 16 個構造的 3D 模型與檢視器，可旋轉、分層、點選看中英文名稱，供解剖教學。",
+          "intro_source": "readme_manual",
           "intro_thin": false,
-          "readme_hash": "298a9d9260f0d8b3",
-          "archived": false
-        },
-        {
-          "name": "AIskillsintro",
-          "full_name": "keanu77/AIskillsintro",
-          "url": "https://github.com/keanu77/AIskillsintro",
-          "description": "Claude Code Skills 目錄：可搜尋、分類瀏覽的 Agent Skills 導覽站，整理 Anthropic 官方與社群來源",
-          "topics": [
-            "agent-skills",
-            "anthropic",
-            "catalog",
-            "claude-code",
-            "nextjs",
-            "tailwindcss",
-            "typescript"
-          ],
-          "language": "TypeScript",
-          "stars": 5,
-          "pushed_at": "2026-12-21T06:57:23Z",
-          "theme": "生成式 AI／LLM",
-          "intro_zh": "問題：無法快速找到合適的 Agent Skills 及其安裝指令；做法：整理並分類多來源的技能，提供搜尋與篩選功能",
-          "intro_source": "readme_llm",
-          "intro_thin": false,
-          "readme_hash": "639b74e5f7617282",
           "archived": false
         },
         {
@@ -10761,9 +10762,9 @@
           "stars": 2,
           "pushed_at": "2026-11-14T13:14:53Z",
           "theme": null,
-          "intro_zh": "問題：說明未寫具體痛點；做法：3D／相機／瀏覽器相關工具",
-          "intro_source": "synthesize",
-          "intro_thin": true,
+          "intro_zh": "問題：解剖構造和自己身體的位置不好對照；做法：瀏覽器以鏡頭追蹤頭、手與身體，讓 3D 骨骼、肌肉與神經跟著動作，影像不上傳，可切換繁中／英文標籤。",
+          "intro_source": "readme_manual",
+          "intro_thin": false,
           "archived": false
         },
         {
@@ -11064,9 +11065,9 @@
           "stars": 0,
           "pushed_at": "2026-12-23T01:14:07Z",
           "theme": null,
-          "intro_zh": "問題：說明未寫具體痛點；做法：成美診所｜高醫師門診衛教：長效（基礎）胰島素居家調整指南（2 × 3 簡易法則）",
-          "intro_source": "synthesize",
-          "intro_thin": true,
+          "intro_zh": "問題：第二型糖尿病病人在家調整長效胰島素時缺少簡單規則；做法：以「2 × 3 簡易法則」寫成的門診衛教網頁，可離線閱讀與 A4 列印。",
+          "intro_source": "readme_manual",
+          "intro_thin": false,
           "archived": false
         },
         {
@@ -11458,9 +11459,9 @@
           "stars": 0,
           "pushed_at": "2026-12-09T04:17:10Z",
           "theme": "行動應用",
-          "intro_zh": "問題：說明未寫具體痛點；做法：Control／Android／瀏覽器相關工具",
-          "intro_source": "synthesize",
-          "intro_thin": true,
+          "intro_zh": "問題：想從瀏覽器遠端操作 Android 手機；做法：透過 tailnet 以 ws-scrcpy 控制手機，附安裝腳本與 adb 保活。",
+          "intro_source": "readme_manual",
+          "intro_thin": false,
           "archived": false
         },
         {
@@ -11497,9 +11498,9 @@
           "stars": 0,
           "pushed_at": "2026-11-15T06:14:18Z",
           "theme": null,
-          "intro_zh": "問題：說明未寫具體痛點；做法：離線，用於documents on Apple Silicon — menu",
-          "intro_source": "synthesize",
-          "intro_thin": true,
+          "intro_zh": "問題：病人安全事件報告等繁中文件裡的人名要逐一去除；做法：Mac 選單列 App 以本機模型找出人名並改成○，寫入前人工確認，保留 Word／Excel／PPT 原格式。",
+          "intro_source": "readme_manual",
+          "intro_thin": false,
           "archived": false
         },
         {
@@ -11656,9 +11657,9 @@
           "stars": 0,
           "pushed_at": "2026-11-28T23:58:54Z",
           "theme": null,
-          "intro_zh": "問題：說明未寫具體痛點；做法：筆記",
-          "intro_source": "synthesize",
-          "intro_thin": true,
+          "intro_zh": "問題：肺移植相關知識需要整理複習；做法：肺移植讀書筆記網頁。",
+          "intro_source": "readme_manual",
+          "intro_thin": false,
           "archived": false
         },
         {
@@ -11671,9 +11672,9 @@
           "stars": 0,
           "pushed_at": "2026-11-14T00:10:24Z",
           "theme": null,
-          "intro_zh": "問題：說明未寫具體痛點；做法：Miller／Kaplans／EACTS／2024／Experience相關工具",
-          "intro_source": "synthesize",
-          "intro_thin": true,
+          "intro_zh": "問題：體外循環（CPB）迴路的元件與建議分散在教科書與指引；做法：以 CPB 迴路示意圖為底的互動筆記，點元件看對應筆記與 EACTS 2024 建議（公開版不含照片）。",
+          "intro_source": "readme_manual",
+          "intro_thin": false,
           "archived": false
         },
         {
@@ -12485,7 +12486,7 @@
           "topics": [],
           "language": "Python",
           "stars": 1,
-          "pushed_at": "2026-12-28T02:11:32Z",
+          "pushed_at": "2026-12-28T05:17:24Z",
           "theme": null,
           "intro_zh": "問題：臨床醫師在短時間內無法快速查詢大腸直腸外科的關鍵文獻；做法：搭載 AI Agent 自動文獻追蹤系統，快速檢索資料",
           "intro_source": "readme_llm",
@@ -12631,9 +12632,9 @@
           "stars": 0,
           "pushed_at": "2026-11-20T05:34:28Z",
           "theme": "生成式 AI／LLM",
-          "intro_zh": "問題：說明未寫具體痛點；做法：把醫師口頭的病情說明忠實整理成可貼入病歷的繁體中文紀錄的 Claude skill",
-          "intro_source": "synthesize",
-          "intro_thin": true,
+          "intro_zh": "問題：醫師對病人的口頭說明寫進病歷時常只剩「已告知」，留不住說了什麼、病人如何回應；做法：Claude skill 把口語說明整理成可貼入病歷的繁中紀錄，原文沒有的內容標「待確認」、不補寫。",
+          "intro_source": "readme_manual",
+          "intro_thin": false,
           "archived": false
         },
         {
@@ -13519,6 +13520,21 @@
       "error": null,
       "repos": [
         {
+          "name": "obesity-education-clinic",
+          "full_name": "philia81301-commits/obesity-education-clinic",
+          "url": "https://github.com/philia81301-commits/obesity-education-clinic",
+          "description": null,
+          "topics": [],
+          "language": "HTML",
+          "stars": 0,
+          "pushed_at": "2026-12-28T08:30:40Z",
+          "theme": "臨床指引／路徑",
+          "intro_zh": "問題：說明未寫具體痛點；做法：教育／診所相關的命令列工具",
+          "intro_source": "heuristic",
+          "intro_thin": true,
+          "archived": false
+        },
+        {
           "name": "weight-clinic-game",
           "full_name": "philia81301-commits/weight-clinic-game",
           "url": "https://github.com/philia81301-commits/weight-clinic-game",
@@ -13528,9 +13544,9 @@
           "stars": 0,
           "pushed_at": "2026-12-25T02:06:29Z",
           "theme": "臨床指引／路徑",
-          "intro_zh": "問題：說明未寫具體痛點；做法：減重門診模擬：互動看診練習",
-          "intro_source": "synthesize",
-          "intro_thin": true,
+          "intro_zh": "問題：減重門診的評估、用藥與追蹤決策需要練習；做法：以五位去識別個案做互動看診練習，每一步選擇都附回饋與學習重點。",
+          "intro_source": "readme_manual",
+          "intro_thin": false,
           "archived": false
         },
         {
@@ -13544,21 +13560,6 @@
           "pushed_at": "2026-12-10T02:27:42Z",
           "theme": null,
           "intro_zh": "問題：說明不足，看不出具體痛點；做法：AI相關工具或實驗說明不足",
-          "intro_source": "heuristic",
-          "intro_thin": true,
-          "archived": false
-        },
-        {
-          "name": "obesity-education-clinic",
-          "full_name": "philia81301-commits/obesity-education-clinic",
-          "url": "https://github.com/philia81301-commits/obesity-education-clinic",
-          "description": null,
-          "topics": [],
-          "language": "HTML",
-          "stars": 0,
-          "pushed_at": "2026-12-02T02:12:29Z",
-          "theme": "臨床指引／路徑",
-          "intro_zh": "問題：說明未寫具體痛點；做法：教育／診所相關的命令列工具",
           "intro_source": "heuristic",
           "intro_thin": true,
           "archived": false
@@ -13809,9 +13810,39 @@
     {
       "login": "shin13",
       "profile_url": "https://github.com/shin13",
-      "repo_count": 18,
+      "repo_count": 19,
       "error": null,
       "repos": [
+        {
+          "name": "yt-archive-kit",
+          "full_name": "shin13/yt-archive-kit",
+          "url": "https://github.com/shin13/yt-archive-kit",
+          "description": null,
+          "topics": [],
+          "language": "Swift",
+          "stars": 0,
+          "pushed_at": "2026-12-28T17:31:05Z",
+          "theme": null,
+          "intro_zh": "問題：說明不足，看不出具體痛點；做法：封存資料相關工具或實驗說明不足",
+          "intro_source": "synthesize",
+          "intro_thin": true,
+          "archived": false
+        },
+        {
+          "name": "homebrew-tap",
+          "full_name": "shin13/homebrew-tap",
+          "url": "https://github.com/shin13/homebrew-tap",
+          "description": "Homebrew tap for shin13 macOS apps and CLI tools",
+          "topics": [],
+          "language": "Ruby",
+          "stars": 0,
+          "pushed_at": "2026-12-28T17:18:21Z",
+          "theme": null,
+          "intro_zh": "問題：macOS 使用者需要方便安裝作者的 App 與命令列工具；做法：Homebrew tap。",
+          "intro_source": "readme_manual",
+          "intro_thin": false,
+          "archived": false
+        },
         {
           "name": "nhi-knowledge-extractor",
           "full_name": "shin13/nhi-knowledge-extractor",
@@ -13832,21 +13863,6 @@
           "intro_source": "readme_llm",
           "intro_thin": false,
           "readme_hash": "4127e27597ceecb0",
-          "archived": false
-        },
-        {
-          "name": "yt-archive-kit",
-          "full_name": "shin13/yt-archive-kit",
-          "url": "https://github.com/shin13/yt-archive-kit",
-          "description": null,
-          "topics": [],
-          "language": "Swift",
-          "stars": 0,
-          "pushed_at": "2026-12-15T05:11:49Z",
-          "theme": null,
-          "intro_zh": "問題：說明不足，看不出具體痛點；做法：封存資料相關工具或實驗說明不足",
-          "intro_source": "synthesize",
-          "intro_thin": true,
           "archived": false
         },
         {
@@ -14638,12 +14654,28 @@
           "topics": [],
           "language": "Python",
           "stars": 0,
-          "pushed_at": "2026-12-27T08:28:51Z",
+          "pushed_at": "2026-12-28T09:31:10Z",
           "theme": "文獻／臨床試驗",
           "intro_zh": "問題：無法及時獲取最新醫學期刊文獻摘要；做法：自動抓取 RSS 並翻譯摘要推送至 Telegram",
           "intro_source": "readme_llm",
           "intro_thin": false,
           "readme_hash": "11ed255c24f35fb0",
+          "archived": false
+        },
+        {
+          "name": "dementia-uptodate",
+          "full_name": "t0mst0ne/dementia-uptodate",
+          "url": "https://github.com/t0mst0ne/dementia-uptodate",
+          "description": null,
+          "topics": [],
+          "language": "Python",
+          "stars": 0,
+          "pushed_at": "2026-12-28T05:42:02Z",
+          "theme": null,
+          "intro_zh": "問題：無法即時獲取失智症相關的最新研究與臨床試驗資訊；做法：自動彙整並發布每週報告至 GitHub Wiki",
+          "intro_source": "readme_llm",
+          "intro_thin": false,
+          "readme_hash": "3e88ed385dc9f254",
           "archived": false
         },
         {
@@ -14656,9 +14688,9 @@
           "stars": 0,
           "pushed_at": "2026-12-22T14:08:41Z",
           "theme": null,
-          "intro_zh": "問題：說明不足，看不出具體痛點；做法：失智／教育相關工具或實驗說明不足",
-          "intro_source": "synthesize",
-          "intro_thin": true,
+          "intro_zh": "問題：阿茲海默病與失智症的新診斷工具不易用白話理解；做法：15 集互動網頁衛教，涵蓋成因、Amyloid PET、p-tau217 血液篩檢等主題。",
+          "intro_source": "readme_manual",
+          "intro_thin": false,
           "archived": false
         },
         {
@@ -14678,22 +14710,6 @@
           "archived": false
         },
         {
-          "name": "dementia-uptodate",
-          "full_name": "t0mst0ne/dementia-uptodate",
-          "url": "https://github.com/t0mst0ne/dementia-uptodate",
-          "description": null,
-          "topics": [],
-          "language": "Python",
-          "stars": 0,
-          "pushed_at": "2026-12-21T04:55:43Z",
-          "theme": null,
-          "intro_zh": "問題：無法即時獲取失智症相關的最新研究與臨床試驗資訊；做法：自動彙整並發布每週報告至 GitHub Wiki",
-          "intro_source": "readme_llm",
-          "intro_thin": false,
-          "readme_hash": "3e88ed385dc9f254",
-          "archived": false
-        },
-        {
           "name": "ob-med-slides-builder",
           "full_name": "t0mst0ne/ob-med-slides-builder",
           "url": "https://github.com/t0mst0ne/ob-med-slides-builder",
@@ -14703,9 +14719,9 @@
           "stars": 0,
           "pushed_at": "2026-11-26T14:37:19Z",
           "theme": "生成式 AI／LLM",
-          "intro_zh": "問題：說明未寫具體痛點；做法：閱讀簡報的工具",
-          "intro_source": "synthesize",
-          "intro_thin": true,
+          "intro_zh": "問題：醫學與衛教簡報常缺少可追溯的原始圖表；做法：從 Obsidian 知識庫取材，產出只用期刊原圖、每頁附 DOI 的有聲簡報、影片與 PPTX。",
+          "intro_source": "readme_manual",
+          "intro_thin": false,
           "archived": false
         },
         {
@@ -14718,9 +14734,9 @@
           "stars": 0,
           "pushed_at": "2026-11-14T15:02:32Z",
           "theme": null,
-          "intro_zh": "問題：說明不足，看不出具體痛點；做法：線上相關工具或實驗說明不足",
-          "intro_source": "synthesize",
-          "intro_thin": true,
+          "intro_zh": "問題：史丹佛線上課程分散、不易回顧；做法：整理課程頁面與資料的靜態網站。",
+          "intro_source": "readme_manual",
+          "intro_thin": false,
           "archived": false
         },
         {
@@ -15283,9 +15299,9 @@
           "stars": 0,
           "pushed_at": "2026-12-08T19:32:30Z",
           "theme": "教育／學習資源",
-          "intro_zh": "問題：說明未寫具體痛點；做法：通用型 AI 家教，針對任何學科的學習過程給予個人化指導",
-          "intro_source": "synthesize",
-          "intro_thin": true,
+          "intro_zh": "問題：學習時缺少依個人進度引導的家教；做法：通用型 AI 家教，針對任何學科以提問方式引導學習。",
+          "intro_source": "readme_manual",
+          "intro_thin": false,
           "archived": false
         },
         {
@@ -16373,7 +16389,7 @@
           "topics": [],
           "language": "HTML",
           "stars": 0,
-          "pushed_at": "2026-12-28T04:08:49Z",
+          "pushed_at": "2026-12-28T07:11:01Z",
           "theme": "健保／編碼與申報",
           "intro_zh": "問題：查詢健保政策時無法快速找到所需的給付規定；做法：提供逐條給付規定全文查詢與自動更新機制",
           "intro_source": "readme_llm",
@@ -16439,9 +16455,9 @@
           "stars": 0,
           "pushed_at": "2026-12-13T03:10:18Z",
           "theme": null,
-          "intro_zh": "問題：說明未寫具體痛點；做法：AI 在基層診所的角色與運用：演講提示詞與連結",
-          "intro_source": "synthesize",
-          "intro_thin": true,
+          "intro_zh": "問題：基層診所想了解 AI 的角色與運用；做法：整理演講用的提示詞與連結網頁。",
+          "intro_source": "readme_manual",
+          "intro_thin": false,
           "archived": false
         },
         {
@@ -16454,9 +16470,9 @@
           "stars": 10,
           "pushed_at": "2026-12-04T15:48:33Z",
           "theme": null,
-          "intro_zh": "問題：說明不足，看不出具體痛點；做法：SeeUrMeds：依名稱推斷的工具／實驗沒有可讀說明",
-          "intro_source": "synthesize",
-          "intro_thin": true,
+          "intro_zh": "問題：病人常用「白色圓圓那顆」描述用藥，醫師對不出是哪顆；做法：Chrome 擴充在健保雲端藥歷側欄列出各藥外觀照與特徵，並整理跨院檢驗趨勢。",
+          "intro_source": "readme_manual",
+          "intro_thin": false,
           "archived": false
         },
         {
@@ -17178,7 +17194,7 @@
           "topics": [],
           "language": "TypeScript",
           "stars": 0,
-          "pushed_at": "2026-12-28T04:09:42Z",
+          "pushed_at": "2026-12-28T16:31:53Z",
           "theme": null,
           "intro_zh": "問題：說明不足，看不出具體痛點；做法：拖曳相關工具或實驗說明不足",
           "intro_source": "synthesize",
@@ -17214,7 +17230,7 @@
           ],
           "language": "Python",
           "stars": 31,
-          "pushed_at": "2026-12-27T10:30:58Z",
+          "pushed_at": "2026-12-28T16:21:11Z",
           "theme": "文獻／臨床試驗",
           "intro_zh": "問題：研究人員在多來源文獻搜尋時缺乏有效工具；做法：提供多來源資料庫的智能文獻搜尋與分析功能",
           "intro_source": "readme_llm",
@@ -18286,9 +18302,9 @@
           "stars": 0,
           "pushed_at": "2026-12-21T16:28:59Z",
           "theme": null,
-          "intro_zh": "問題：說明未寫具體痛點；做法：Windows／Markdown／檢視器／瀏覽器相關工具",
-          "intro_source": "synthesize",
-          "intro_thin": true,
+          "intro_zh": "問題：Windows 上雙擊 Markdown 檔看不到排版結果；做法：雙擊 .md 即以瀏覽器顯示渲染後的內容。",
+          "intro_source": "readme_manual",
+          "intro_thin": false,
           "archived": false
         },
         {
@@ -18493,9 +18509,9 @@
           "stars": 0,
           "pushed_at": "2026-12-07T22:41:44Z",
           "theme": null,
-          "intro_zh": "問題：說明不足，看不出具體痛點；做法：weight maintenance：依名稱推斷的工具／實驗沒有可讀說明",
-          "intro_source": "synthesize",
-          "intro_thin": true,
+          "intro_zh": "問題：使用 tirzepatide 減重達標後，維持期要續用、減量或停藥缺乏整理；做法：整理 SURMOUNT-4、SURMOUNT-MAINTAIN 等研究的體重與代謝變化，比較不同維持策略的證據。",
+          "intro_source": "readme_manual",
+          "intro_thin": false,
           "archived": false
         },
         {
@@ -18508,9 +18524,9 @@
           "stars": 0,
           "pushed_at": "2026-11-26T20:18:15Z",
           "theme": null,
-          "intro_zh": "問題：說明不足，看不出具體痛點；做法：AI／學習相關工具或實驗說明不足",
-          "intro_source": "synthesize",
-          "intro_thin": true,
+          "intro_zh": "問題：AI 協助回顧 780G 資料時需要一致的參數知識與界線；做法：整理公開來源的 780G 參數說明與合成測試提示，供 AI 匯入（草稿，未經臨床核准）。",
+          "intro_source": "readme_manual",
+          "intro_thin": false,
           "archived": false
         },
         {
@@ -18523,9 +18539,9 @@
           "stars": 0,
           "pushed_at": "2026-11-23T15:31:43Z",
           "theme": null,
-          "intro_zh": "問題：說明不足，看不出具體痛點；做法：AI相關工具或實驗說明不足",
-          "intro_source": "synthesize",
-          "intro_thin": true,
+          "intro_zh": "問題：胰島素幫浦與 CGM 資料多，醫師調參數前需要整理；做法：以合成資料分析 780G 血糖與胰島素事件，產生供醫師審核的方向（原型）。",
+          "intro_source": "readme_manual",
+          "intro_thin": false,
           "archived": false
         },
         {
