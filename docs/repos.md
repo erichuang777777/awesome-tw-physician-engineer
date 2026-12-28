@@ -1,7 +1,7 @@
 # 專案資料庫
 
-產生時間：`2026-12-21 11:28（台北時間）`
-帳號 **51** · 倉庫 **1073**
+產生時間：`2026-12-28 12:09（台北時間）`
+帳號 **51** · 倉庫 **1084**
 
 > 僅列出 @帳號 與公開倉庫名稱／網址／說明；不含真實姓名、院所或 commit 內容。
 
@@ -9,7 +9,7 @@
 
 ## 目錄
 
-- [@agoodbear](#agoodbear)（20）
+- [@agoodbear](#agoodbear)（21）
 - [@b0807249](#b0807249)（8）
 - [@ccherdoctor-chiu](#ccherdoctor-chiu)（6）
 - [@cctroc](#cctroc)（5）
@@ -17,22 +17,22 @@
 - [@chswei](#chswei)（11）
 - [@chuyungtsai](#chuyungtsai)（8）
 - [@CJRonald](#cjronald)（4）
-- [@ckt520728](#ckt520728)（13）
+- [@ckt520728](#ckt520728)（15）
 - [@cutemo0953](#cutemo0953)（5）
 - [@Cycasio](#cycasio)（25）
 - [@didiowen](#didiowen)（8）
-- [@drpwchen](#drpwchen)（29）
+- [@drpwchen](#drpwchen)（30）
 - [@Drvinc](#drvinc)（7）
-- [@erichuang777777](#erichuang777777)（33）
+- [@erichuang777777](#erichuang777777)（32）
 - [@galencky](#galencky)（20）
-- [@gosienna](#gosienna)（56）
+- [@gosienna](#gosienna)（58）
 - [@homigin](#homigin)（3）
-- [@htlin222](#htlin222)（191）
+- [@htlin222](#htlin222)（192）
 - [@irene2023study](#irene2023study)（5）
 - [@jjtseng93](#jjtseng93)（26）
 - [@kaneyxx](#kaneyxx)（19）
 - [@keanu77](#keanu77)（21）
-- [@kenkao0127-droid](#kenkao0127-droid)（10）
+- [@kenkao0127-droid](#kenkao0127-droid)（11）
 - [@LiangWeiTseng](#liangweitseng)（4）
 - [@littlecanargie](#littlecanargie)（8）
 - [@liyoungc](#liyoungc)（11）
@@ -42,7 +42,7 @@
 - [@nps798](#nps798)（4）
 - [@odafeng](#odafeng)（38）
 - [@peishenwu](#peishenwu)（15）
-- [@philia81301-commits](#philia81301-commits)（15）
+- [@philia81301-commits](#philia81301-commits)（16）
 - [@pojenhsiao](#pojenhsiao)（2）
 - [@shin13](#shin13)（18）
 - [@soanseng](#soanseng)（24）
@@ -53,12 +53,12 @@
 - [@tinchangchang](#tinchangchang)（2）
 - [@TLAN1012](#tlan1012)（18）
 - [@tsaiid](#tsaiid)（32）
-- [@u9401066](#u9401066)（30）
+- [@u9401066](#u9401066)（32）
 - [@y-cliu](#y-cliu)（1）
 - [@yfwu](#yfwu)（7）
 - [@ykuo2](#ykuo2)（4）
 - [@YuChen-S](#yuchen-s)（9）
-- [@Yuchunchen](#yuchunchen)（10）
+- [@Yuchunchen](#yuchunchen)（11）
 - [@zinojeng](#zinojeng)（115）
 
 ## [@agoodbear](https://github.com/agoodbear) {#agoodbear}
@@ -66,6 +66,7 @@
 - [tw-er-ref-2x9k](https://github.com/agoodbear/tw-er-ref-2x9k) — 問題：說明未寫具體痛點；做法：急診／急重症速查參考
 - [em-pulse-tw](https://github.com/agoodbear/em-pulse-tw) — 問題：急診醫學與重症照護文獻更新不及時，無法快速獲得最新研究；做法：自動掃描 PubMed，依影響力排序生成可篩選網頁
 - [agoodbear.github.io](https://github.com/agoodbear/agoodbear.github.io) — 問題：個人頁面，沒有單一待解問題；做法：作品集站，沒有可單獨說明的做法
+- [er-guide](https://github.com/agoodbear/er-guide) — 問題：說明未寫具體痛點；做法：急診3D帶路
 - [slidecue](https://github.com/agoodbear/slidecue) — 問題：上台時無法同時保持與聽眾的眼神接觸和查看講稿；做法：將講稿顯示在眼鏡鏡片上，並自動翻頁更新內容
 - [omi-learning-site](https://github.com/agoodbear/omi-learning-site) — 問題：使用者無法快速註冊並獲得適當的角色；做法：設計註冊流程並自動分配用戶角色
 - [roam-cc-mark](https://github.com/agoodbear/roam-cc-mark) — 問題：在 Roam 中無法快速標記和管理需要修改的文字；做法：透過框選文字自動生成標記子 block 及指令泡泡框
@@ -168,9 +169,11 @@
 
 ## [@ckt520728](https://github.com/ckt520728) {#ckt520728}
 
-- [2026Cordex](https://github.com/ckt520728/2026Cordex) — 問題：多個 AI agent 分工時缺少協調框架；做法：整理 agentic 框架與多 agent 協作的設計模式
+- [discovery-lab-rsi](https://github.com/ckt520728/discovery-lab-rsi) — 問題：說明不足，看不出具體痛點；做法：discovery lab rsi：依名稱推斷的工具／實驗沒有可讀說明
 - [kidney-cognition-lab](https://github.com/ckt520728/kidney-cognition-lab) — 問題：腎臟臨床與認知神經科學研究成果散在各處；做法：GitHub Pages 互動式學術入口網站，整合研究主題與工具
 - [claude-skills](https://github.com/ckt520728/claude-skills) — 問題：統計與因果推論概念光看公式不好懂；做法：Claude Code 技能產生單檔互動頁，用可調參數的蒙地卡羅模擬示範方法何時失效
+- [2026Cordex](https://github.com/ckt520728/2026Cordex) — 問題：多個 AI agent 分工時缺少協調框架；做法：整理 agentic 框架與多 agent 協作的設計模式
+- [config_yml](https://github.com/ckt520728/config_yml) — 問題：說明不足，看不出具體痛點；做法：設定相關工具或實驗說明不足
 - [causal-inference-genealogy](https://github.com/ckt520728/causal-inference-genealogy) — 問題：說明未寫具體痛點；做法：因果推論的百年系譜：丁鵬《A First Course in Causal
 - [claude-agent-demo](https://github.com/ckt520728/claude-agent-demo) — 問題：想用 Claude Agent SDK 卻缺少最小可跑範例；做法：Python 起始專案示範 query 與 ClaudeSDKClient 兩種用法
 - [agy-harness](https://github.com/ckt520728/agy-harness) — 問題：長流程 AI agent 會遺失約束、改壞既有成果；做法：確定性控制層，用狀態圖、迴圈與驗證器管住每一步
@@ -231,27 +234,28 @@
 
 ## [@drpwchen](https://github.com/drpwchen) {#drpwchen}
 
+- [ask-your-library](https://github.com/drpwchen/ask-your-library) — 問題：說明未寫具體痛點；做法：搜尋筆記／教科書／講義／MCP／伺服器的筆記
+- [textbook-to-note](https://github.com/drpwchen/textbook-to-note) — 問題：無法有效整理和搜尋大量教科書內容；做法：將 PDF 教科書轉換為可搜尋的知識庫和結構化筆記
+- [lecture-to-notes](https://github.com/drpwchen/lecture-to-notes) — 問題：現場錄音無法快速轉換為結構化筆記；做法：將錄音轉換為同步的 HTML 瀏覽器，整合視頻、逐字稿和摘要
+- [codex-pacer](https://github.com/drpwchen/codex-pacer) — 問題：無法即時掌握 Codex 使用狀態及預算警示；做法：透過腳本讀取 token_count 事件並持續快照記錄
+- [agy-pacer](https://github.com/drpwchen/agy-pacer) — 問題：說明不足，看不出具體痛點；做法：生成式 AI／LLM方向工具或實驗說明不足
+- [claude-pacer](https://github.com/drpwchen/claude-pacer) — 問題：自動代理在使用限制接近時無法優雅結束任務；做法：在使用達到85%時注入結束指令以避免中斷
+- [ha-taipower-estimate](https://github.com/drpwchen/ha-taipower-estimate) — 問題：說明未寫具體痛點；做法：用你家電表 sensor 預估這期台電電費的 Home Assistant
 - [paper-fetch](https://github.com/drpwchen/paper-fetch) — 問題：無法快速獲取學術論文的完整 PDF 檔案；做法：依序嘗試開放存取及出版社 API 取得文件
 - [asr-benchmark](https://github.com/drpwchen/asr-benchmark) — 問題：無法評估語音辨識模型在特定領域資料上的表現；做法：建立字典檢查模型輸出詞彙的真實性與準確性
 - [multi-ai-dispatch](https://github.com/drpwchen/multi-ai-dispatch) — 問題：說明未寫具體痛點；做法：Multi-AI／Claude／Code／Antigravity
-- [textbook-to-note](https://github.com/drpwchen/textbook-to-note) — 問題：無法有效整理和搜尋大量教科書內容；做法：將 PDF 教科書轉換為可搜尋的知識庫和結構化筆記
-- [ask-your-library](https://github.com/drpwchen/ask-your-library) — 問題：說明未寫具體痛點；做法：搜尋筆記／教科書／講義／MCP／伺服器的筆記
 - [ai-travel-kit](https://github.com/drpwchen/ai-travel-kit) — 問題：說明未寫具體痛點；做法：讓 AI 先訪談你、建立你自己的旅行總檔，再陪你走過每趟旅行的前中後
 - [urology-ai-demo](https://github.com/drpwchen/urology-ai-demo) — 問題：醫師不知道怎麼交辦 AI 清理雜亂的臨床資料表；做法：亂數產生故意做亂的結石處置假資料，附分幕交辦句練習
 - [nursing-report-tutor](https://github.com/drpwchen/nursing-report-tutor) — 問題：護理新人寫讀書報告、實證報告不熟評分表要求；做法：把評分表與範例寫成 AI 技能檔，逐步帶寫並用程式核對引用
-- [claude-pacer](https://github.com/drpwchen/claude-pacer) — 問題：自動代理在使用限制接近時無法優雅結束任務；做法：在使用達到85%時注入結束指令以避免中斷
 - [im-ai-agent-1013](https://github.com/drpwchen/im-ai-agent-1013) — 問題：醫師想學會讓 AI 檢查值班表，卻沒有安全的練習素材；做法：三組虛構班表練習，從整理好的規則到口述、反推規則
-- [ha-taipower-estimate](https://github.com/drpwchen/ha-taipower-estimate) — 問題：說明未寫具體痛點；做法：用你家電表 sensor 預估這期台電電費的 Home Assistant
 - [fbkit](https://github.com/drpwchen/fbkit) — 問題：無法有效管理 Facebook 貼文、評論及排程；做法：透過 GraphQL API 自動化操作，並驗證每個指令的成功執行
 - [deja-browser](https://github.com/drpwchen/deja-browser) — 問題：說明未寫具體痛點；做法：代理人／瀏覽器／Chromium相關工具
 - [evernote-rescue](https://github.com/drpwchen/evernote-rescue) — 問題：Evernote 轉移到 Obsidian 後，筆記中的圖片連結和標籤出現錯誤；做法：透過工具修復圖片連結、轉換截圖為文字及重新命名標籤
 - [note-supplement](https://github.com/drpwchen/note-supplement) — 問題：無法將新資料安全合併至已有筆記中，擔心舊資料被覆蓋；做法：提供衝突檢測與強制引用的合併機制
-- [lecture-to-notes](https://github.com/drpwchen/lecture-to-notes) — 問題：現場錄音無法快速轉換為結構化筆記；做法：將錄音轉換為同步的 HTML 瀏覽器，整合視頻、逐字稿和摘要
 - [exam-practice](https://github.com/drpwchen/exam-practice) — 問題：醫師在準備專科考試時缺乏有效的練習工具；做法：利用 FSRS 演算法進行間隔重複的考題練習系統
 - [paper-review-and-digest](https://github.com/drpwchen/paper-review-and-digest) — 問題：無法有效評估學術論文的可信度與內容；做法：分別進行論文評價與內容摘要的技能運用
 - [paper-radar](https://github.com/drpwchen/paper-radar) — 問題：每天有大量期刊更新，難以篩選出有價值的文獻；做法：自動抓取並依研究興趣評分排序，推送至私密網頁
 - [openevidence-tools](https://github.com/drpwchen/openevidence-tools) — 問題：臨床問題的引用資料可能不正確，無法信任；做法：透過交叉檢查每個引用，確保資料來源的正確性
-- [codex-pacer](https://github.com/drpwchen/codex-pacer) — 問題：無法即時掌握 Codex 使用狀態及預算警示；做法：透過腳本讀取 token_count 事件並持續快照記錄
 - [ytscribe](https://github.com/drpwchen/ytscribe) — 問題：無法一次性獲取整個 YouTube 頻道的逐字稿；做法：優先下載字幕，無字幕時使用本地 Whisper 生成逐字稿
 - [chart-scrub](https://github.com/drpwchen/chart-scrub) — 問題：臨床文本中包含個人識別資訊，無法安全使用；做法：使用本地規則引擎進行去識別化處理
 - [loan-invest-sim](https://github.com/drpwchen/loan-invest-sim) — 問題：無法評估借款購買全球 ETF 的風險與回報；做法：使用可重現的蒙地卡羅模擬進行分析與互動模擬器
@@ -274,7 +278,6 @@
 ## [@erichuang777777](https://github.com/erichuang777777) {#erichuang777777}
 
 - [2026_NTUCC_breastcacner_island](https://github.com/erichuang777777/2026_NTUCC_breastcacner_island) — 問題：說明未寫具體痛點；做法：乳癌相關工具；偏腫瘤／血液相關
-- [NTUCC-meetup-space](https://github.com/erichuang777777/NTUCC-meetup-space) — 問題：說明不足，看不出具體痛點；做法：NTUCC meetup space：依名稱推斷的工具／實驗沒有可讀說明
 - [awesome-tw-physician-engineer](https://github.com/erichuang777777/awesome-tw-physician-engineer) — 問題：臨床醫事人員缺乏展示開發能力的平台；做法：彙整具開發能力的醫師工程師名單與專案連結
 - [medical-bench-tw](https://github.com/erichuang777777/medical-bench-tw) — 問題：說明未寫具體痛點；做法：醫療／PR-based／論文／分析／繁體相關工具
 - [shift-rules-review](https://github.com/erichuang777777/shift-rules-review) — 問題：說明未寫具體痛點；做法：排班規則逐條審閱（不含個人資料）
@@ -332,15 +335,17 @@
 
 ## [@gosienna](https://github.com/gosienna) {#gosienna}
 
+- [Project03_InfoDepo](https://github.com/gosienna/Project03_InfoDepo) — 問題：無法在無網路環境下閱讀電子書；做法：將電子書檔案儲存於瀏覽器的 IndexedDB 中
+- [world_beetle_arena](https://github.com/gosienna/world_beetle_arena) — 問題：說明不足，看不出具體痛點；做法：world beetle arena：依名稱推斷的工具／實驗沒有可讀說明
+- [wondering_insect_world](https://github.com/gosienna/wondering_insect_world) — 問題：說明不足，看不出具體痛點；做法：wondering insect world：依名稱推斷的工具／實驗沒有可讀說明
 - [Project14_ChromeLLMBackend](https://github.com/gosienna/Project14_ChromeLLMBackend) — 問題：每個網頁 App 都要各自載入或串接語言模型；做法：Chrome 擴充提供共用的 window.LanguageModel，模型只載一次供各分頁使用
+- [Project01_EDF_viewer](https://github.com/gosienna/Project01_EDF_viewer) — 問題：無法有效查看和分析 EDF 格式的生理訊號數據；做法：提供網頁應用程式以互動方式顯示生理訊號波形
 - [scratch_customized](https://github.com/gosienna/scratch_customized) — 問題：說明不足，看不出具體痛點；做法：scratch customized：依名稱推斷的工具／實驗沒有可讀說明
 - [instructor](https://github.com/gosienna/instructor) — 問題：說明未寫具體痛點；做法：技能包／IDE相關工具
 - [cross_platform_personal_DB](https://github.com/gosienna/cross_platform_personal_DB) — 問題：說明不足，看不出具體痛點；做法：平台／DB相關工具或實驗說明不足
-- [Project03_InfoDepo](https://github.com/gosienna/Project03_InfoDepo) — 問題：無法在無網路環境下閱讀電子書；做法：將電子書檔案儲存於瀏覽器的 IndexedDB 中
 - [Project11_LearnRL](https://github.com/gosienna/Project11_LearnRL) — 問題：說明不足，看不出具體痛點；做法：Project11 LearnRL：依名稱推斷的工具／實驗沒有可讀說明
 - [Project17_learn_computer_network](https://github.com/gosienna/Project17_learn_computer_network) — 問題：說明不足，看不出具體痛點；做法：計算／網路相關工具或實驗說明不足
 - [Project15_LearnWithLLM](https://github.com/gosienna/Project15_LearnWithLLM) — 問題：說明不足，看不出具體痛點；做法：Project15 LearnWithLLM：依名稱推斷的工具／實驗沒有可讀說明
-- [Project01_EDF_viewer](https://github.com/gosienna/Project01_EDF_viewer) — 問題：無法有效查看和分析 EDF 格式的生理訊號數據；做法：提供網頁應用程式以互動方式顯示生理訊號波形
 - [Project05_browser_agentic_system](https://github.com/gosienna/Project05_browser_agentic_system) — 問題：無法在瀏覽器中運行基於 LLM 的自主系統；做法：提供一個可直接在瀏覽器執行的框架
 - [Project13_SIMOBGYN](https://github.com/gosienna/Project13_SIMOBGYN) — 問題：說明不足，看不出具體痛點；做法：Project13 SIMOBGYN：依名稱推斷的工具／實驗沒有可讀說明
 - [Project12_BuildPlatformerGame](https://github.com/gosienna/Project12_BuildPlatformerGame) — 問題：說明不足，看不出具體痛點；做法：平台相關工具或實驗說明不足
@@ -397,8 +402,11 @@
 
 ## [@htlin222](https://github.com/htlin222) {#htlin222}
 
-- [CCChange](https://github.com/htlin222/CCChange) — 問題：每日更新的 Claude Code changelog 中文講義無法自動出刊；做法：設計 CI 流程確保 PR 符合特定條件後自動合併
 - [lin-hsiehting](https://github.com/htlin222/lin-hsiehting) — 問題：臨床筆記缺乏法規合規性與結構化資料；做法：使用 JSON-LD 結構化醫療內容並進行法規審核
+- [CCChange](https://github.com/htlin222/CCChange) — 問題：每日更新的 Claude Code changelog 中文講義無法自動出刊；做法：設計 CI 流程確保 PR 符合特定條件後自動合併
+- [dotfiles](https://github.com/htlin222/dotfiles) — 問題：沒有產品問題要解；做法：個人 shell／編輯器設定檔
+- [cf-cookiecutter](https://github.com/htlin222/cf-cookiecutter) — 問題：說明不足，看不出具體痛點；做法：cf cookiecutter：依名稱推斷的工具／實驗沒有可讀說明
+- [.github](https://github.com/htlin222/.github) — 問題：說明不足，看不出具體痛點；做法：.github：依名稱推斷的工具／實驗沒有可讀說明
 - [meta-pipe](https://github.com/htlin222/meta-pipe) — 問題：進行系統性回顧時，文獻篩選和數據提取過程繁瑣；做法：自動化九階段流程，生成可用的手稿輸出
 - [trial-to-slides](https://github.com/htlin222/trial-to-slides) — 問題：說明未寫具體痛點；做法：試驗／簡報相關工具；偏文獻／臨床試驗
 - [action-as-cpu](https://github.com/htlin222/action-as-cpu) — 問題：說明不足，看不出具體痛點；做法：CPU相關工具或實驗說明不足
@@ -407,7 +415,6 @@
 - [inplasy-registration-skill](https://github.com/htlin222/inplasy-registration-skill) — 問題：說明未寫具體痛點；做法：Register／系統性／流程／INPLASY／資料相關工具
 - [osf-registration-skill](https://github.com/htlin222/osf-registration-skill) — 問題：說明未寫具體痛點；做法：Register／系統性／回顧／OSF／Registries相關工具
 - [prospero-registration-skill](https://github.com/htlin222/prospero-registration-skill) — 問題：說明未寫具體痛點；做法：搜尋PDFs／Playwright／代理人／技能包的工具
-- [dotfiles](https://github.com/htlin222/dotfiles) — 問題：沒有產品問題要解；做法：個人 shell／編輯器設定檔
 - [ebm-agent](https://github.com/htlin222/ebm-agent) — 問題：說明未寫具體痛點；做法：代理人平台
 - [robust-lit-review](https://github.com/htlin222/robust-lit-review) — 問題：無法快速生成符合 PRISMA 標準的系統性文獻回顧手稿；做法：自動化文獻回顧流程，產出完整的學術手稿
 - [trial-sequential-analysis-skill](https://github.com/htlin222/trial-sequential-analysis-skill) — 問題：說明未寫具體痛點；做法：技能包，用於代理人／分析；偏文獻／臨床試驗
@@ -445,7 +452,6 @@
 - [cast-player](https://github.com/htlin222/cast-player) — 問題：無法有效播放和控制 asciinema 終端錄影；做法：提供網頁播放器，具備播放控制和主題選擇功能
 - [hema-board-interview-guide](https://github.com/htlin222/hema-board-interview-guide) — 問題：考生準備血液專科口試時缺乏系統性指導；做法：整理歷屆考試主題與問答流程，提供參考資料
 - [irb-in-hurry](https://github.com/htlin222/irb-in-hurry) — 問題：研究者面對繁瑣的 IRB 文件準備流程，耗時且繁複；做法：透過 YAML 配置自動生成所需的 IRB 提交文件
-- [.github](https://github.com/htlin222/.github) — 問題：說明不足，看不出具體痛點；做法：.github：依名稱推斷的工具／實驗沒有可讀說明
 - [mini-claw](https://github.com/htlin222/mini-claw) — 問題：使用者希望在 Telegram 中持續進行 AI 對話但不想支付額外 API 費用；做法：透過現有訂閱直接在 Telegram 中進行對話，並支援檔案附件及命令執行
 - [qa-aegis](https://github.com/htlin222/qa-aegis) — 問題：說明未寫具體痛點；做法：Aegis（QA 防禦術）是幫醫師準備演講問答（Q&A）的 Claude
 - [pelican-riding-bicycle](https://github.com/htlin222/pelican-riding-bicycle) — 問題：說明未寫具體痛點；做法：全程序化 Blender 動畫短片，渲染分段交給 GitHub Actions 平行跑
@@ -510,7 +516,7 @@
 - [ask-oe-with-ego-skill](https://github.com/htlin222/ask-oe-with-ego-skill) — 問題：無法快速從 OpenEvidence 獲取文獻並生成引用格式；做法：透過 ego-lite 捕捉對話並轉換為多種引用格式
 - [promise-v2-tool](https://github.com/htlin222/promise-v2-tool) — 問題：現場無法快速生成標準化的 miTNM 報告；做法：逐步引導讀取 PSMA-PET 掃描並輸出結構化報告
 - [mcq-tui](https://github.com/htlin222/mcq-tui) — 問題：終端機應用缺乏完整的使用者介面和測試機制；做法：結合 Ink 和 TypeScript 實現鍵盤優先的終端機介面與真實端到端測試
-- [mcq-tui](https://github.com/htlin222/mcq-tui) — 問題：終端機應用缺乏完整的使用者介面和測試機制；做法：結合 Ink 和 TypeScript 實現鍵盤優先的終端機介面與真實端到端測試
+- [thinking-habits-course](https://github.com/htlin222/thinking-habits-course) — 問題：說明未寫具體痛點；做法：把思考拆成 83 個可以單獨練的動作：319 支頂尖大學公開課影片
 - [heme-sap](https://github.com/htlin222/heme-sap) — 問題：血液學研究生在學習時無法找到適合的教學資源；做法：提供每個章節對應的高階講座連結以補充學習
 - [tarot-course](https://github.com/htlin222/tarot-course) — 問題：學習塔羅牌時無法清楚知道前置知識與依賴關係；做法：用知識依賴圖標示每個單元的前置連結與學習路徑
 - [photography-course](https://github.com/htlin222/photography-course) — 問題：學習旅行攝影時缺乏自我評估與實證文獻支持；做法：設計自我評估測試並整合經驗文獻查核
@@ -599,10 +605,10 @@
 
 ## [@jjtseng93](https://github.com/jjtseng93) {#jjtseng93}
 
-- [rc2ts](https://github.com/jjtseng93/rc2ts) — 問題：說明未寫具體痛點；做法：驅動／Bun相關工具
+- [buninu](https://github.com/jjtseng93/buninu) — 問題：在不同作業系統中無法快速啟動類 Unix 環境；做法：提供一個命令即可在瀏覽器或終端機啟動的可攜式用戶空間
 - [buninu-browser](https://github.com/jjtseng93/buninu-browser) — 問題：無法使用通用的瀏覽器引擎進行網頁渲染；做法：提供一個基於 JavaScript 和 WebAssembly 的實驗性瀏覽器引擎
 - [buninu-linux](https://github.com/jjtseng93/buninu-linux) — 問題：無法在 Linux 環境中使用 Bun 作為 PID 1 的系統；做法：透過 Buninu Linux 發布專門的 Linux 發行版運行 Bun
-- [buninu](https://github.com/jjtseng93/buninu) — 問題：在不同作業系統中無法快速啟動類 Unix 環境；做法：提供一個命令即可在瀏覽器或終端機啟動的可攜式用戶空間
+- [rc2ts](https://github.com/jjtseng93/rc2ts) — 問題：說明未寫具體痛點；做法：驅動／Bun相關工具
 - [bunmsh](https://github.com/jjtseng93/bunmsh) — 問題：在不同平台上無法找到適合的命令行介面；做法：提供跨平台的命令行解釋器，無需依賴其他庫
 - [flea-qml](https://github.com/jjtseng93/flea-qml) — 問題：說明不足，看不出具體痛點；做法：flea qml：依名稱推斷的工具／實驗沒有可讀說明
 - [js-gotty](https://github.com/jjtseng93/js-gotty) — 問題：無法方便地分享終端機畫面給其他人；做法：透過瀏覽器實現終端機的即時共享功能
@@ -650,15 +656,16 @@
 
 ## [@keanu77](https://github.com/keanu77) {#keanu77}
 
-- [htmlpptskill](https://github.com/keanu77/htmlpptskill) — 問題：無法快速製作可離線播放的 HTML 簡報；做法：透過 AI 指令生成簡報及相關檔案
-- [professional-sports-injury-atlas](https://github.com/keanu77/professional-sports-injury-atlas) — 問題：運動傷害教學素材散在各處、來源難追；做法：依選手、運動、部位索引 200 支影片，連回原始報導
-- [AIskillsintro](https://github.com/keanu77/AIskillsintro) — 問題：無法快速找到合適的 Agent Skills 及其安裝指令；做法：整理並分類多來源的技能，提供搜尋與篩選功能
-- [marathongame](https://github.com/keanu77/marathongame) — 問題：玩家在馬拉松訓練中無法有效管理體力與受傷風險；做法：透過遊戲機制模擬訓練情境，提供即時反饋與衛教資訊
 - [review.sportsmedicine](https://github.com/keanu77/review.sportsmedicine) — 問題：無法快速找到運動醫學與復健的系統性回顧與臨床指引；做法：依部位、主題與族群分類的文獻索引系統
+- [professional-sports-injury-atlas](https://github.com/keanu77/professional-sports-injury-atlas) — 問題：運動傷害教學素材散在各處、來源難追；做法：依選手、運動、部位索引 200 支影片，連回原始報導
+- [shoulder-imaging-course](https://github.com/keanu77/shoulder-imaging-course) — 問題：醫師缺乏系統化的肩部影像自學資源；做法：依專業指引建立標準化的學習路徑與教材管理
 - [3D_anatomy_model](https://github.com/keanu77/3D_anatomy_model) — 問題：說明不足，看不出具體痛點；做法：模型相關工具或實驗說明不足
+- [antidopingplatform](https://github.com/keanu77/antidopingplatform) — 問題：使用者無法快速查詢運動禁藥案例及相關處分；做法：提供國際案例搜尋與資料庫分析功能
+- [AIskillsintro](https://github.com/keanu77/AIskillsintro) — 問題：無法快速找到合適的 Agent Skills 及其安裝指令；做法：整理並分類多來源的技能，提供搜尋與篩選功能
+- [htmlpptskill](https://github.com/keanu77/htmlpptskill) — 問題：無法快速製作可離線播放的 HTML 簡報；做法：透過 AI 指令生成簡報及相關檔案
+- [marathongame](https://github.com/keanu77/marathongame) — 問題：玩家在馬拉松訓練中無法有效管理體力與受傷風險；做法：透過遊戲機制模擬訓練情境，提供即時反饋與衛教資訊
 - [3D_anatomy_camera](https://github.com/keanu77/3D_anatomy_camera) — 問題：說明未寫具體痛點；做法：3D／相機／瀏覽器相關工具
 - [team-taiwan-results](https://github.com/keanu77/team-taiwan-results) — 問題：無法即時獲得中華隊賽程與賽果的最新資訊；做法：定時同步官方成績，自動生成靜態網站展示賽事資料
-- [antidopingplatform](https://github.com/keanu77/antidopingplatform) — 問題：使用者無法快速查詢運動禁藥案例及相關處分；做法：提供國際案例搜尋與資料庫分析功能
 - [reverse-engineer-searcher](https://github.com/keanu77/reverse-engineer-searcher) — 問題：無法快速生成針對金標準文獻的 PubMed 搜尋策略；做法：自動分析 MeSH 產生敏感、平衡、精簡三版搜尋式
 - [keanu77](https://github.com/keanu77/keanu77) — 問題：個人頁面，沒有單一待解問題；做法：作品集站，沒有可單獨說明的做法
 - [exercise-prescription-recommendation](https://github.com/keanu77/exercise-prescription-recommendation) — 問題：使用者無法依年齡與健康狀況獲得適合的運動處方；做法：透過問卷計算 FITT-VP 處方與 AI 產生個人化建議
@@ -668,15 +675,15 @@
 - [athletetype](https://github.com/keanu77/athletetype) — 問題：運動員無法了解自己的運動人格及適合的訓練方式；做法：透過28題情境測驗分析運動人格並提供建議
 - [sports-injury-atlas-starter](https://github.com/keanu77/sports-injury-atlas-starter) — 問題：缺乏可搜尋的運動事件資料庫，無法快速查詢運動傷害相關資訊；做法：建立虛構資料的運動事件圖鑑，支援多種搜尋條件
 - [knee-imaging-course](https://github.com/keanu77/knee-imaging-course) — 問題：醫師缺乏膝關節影像自學資源與標準化學習路徑；做法：整合肌肉骨骼超音波、X 光與 MRI 的課程與資料來源
-- [shoulder-imaging-course](https://github.com/keanu77/shoulder-imaging-course) — 問題：醫師缺乏系統化的肩部影像自學資源；做法：依專業指引建立標準化的學習路徑與教材管理
 - [twexercisemap](https://github.com/keanu77/twexercisemap) — 問題：無法快速了解各縣市運動參與狀況與趨勢；做法：整合運動部開放資料，提供互動式視覺化儀表板
 - [recoverymaze](https://github.com/keanu77/recoverymaze) — 問題：玩家在運動恢復過程中缺乏有效的教育與互動方式；做法：透過迷宮遊戲收集恢復元素並面對風險挑戰
 
 ## [@kenkao0127-droid](https://github.com/kenkao0127-droid) {#kenkao0127-droid}
 
+- [chengmei-basal-insulin-guide](https://github.com/kenkao0127-droid/chengmei-basal-insulin-guide) — 問題：說明未寫具體痛點；做法：成美診所｜高醫師門診衛教：長效（基礎）胰島素居家調整指南（2 × 3 簡易法則）
 - [dr-kao-personal-website](https://github.com/kenkao0127-droid/dr-kao-personal-website) — 問題：個人網站內容更新時缺乏簡便流程；做法：透過直接告知負責人進行內容修改與更新
-- [dr-kao-lung-tool](https://github.com/kenkao0127-droid/dr-kao-lung-tool) — 問題：說明不足，看不出具體痛點；做法：肺相關工具或實驗說明不足
 - [chenggong-meimei-clinic](https://github.com/kenkao0127-droid/chenggong-meimei-clinic) — 問題：網站內容未完整，缺少醫師學歷及設備資訊；做法：靜態頁面結構，便於後續更新與維護
+- [dr-kao-lung-tool](https://github.com/kenkao0127-droid/dr-kao-lung-tool) — 問題：說明不足，看不出具體痛點；做法：肺相關工具或實驗說明不足
 - [chengmei-pneumothorax-education](https://github.com/kenkao0127-droid/chengmei-pneumothorax-education) — 問題：說明未寫具體痛點；做法：成美診所氣胸衛教頁面：咳嗽與胸痛的及時評估
 - [dr-kao-clinic-ai-course](https://github.com/kenkao0127-droid/dr-kao-clinic-ai-course) — 問題：醫師在臨床工作中無法有效整合多種 AI 工具；做法：建立 AI Agent 系統以協調多步驟任務執行
 - [ctc-ipcy-evidence-review](https://github.com/kenkao0127-droid/ctc-ipcy-evidence-review) — 問題：臨床上缺乏無症狀早篩的實證支持與指引；做法：整理文獻與臨床決策支持資料
@@ -782,9 +789,9 @@
 
 ## [@odafeng](https://github.com/odafeng) {#odafeng}
 
+- [crs-knowledge-base](https://github.com/odafeng/crs-knowledge-base) — 問題：臨床醫師在短時間內無法快速查詢大腸直腸外科的關鍵文獻；做法：搭載 AI Agent 自動文獻追蹤系統，快速檢索資料
 - [hemorrhoids-postop](https://github.com/odafeng/hemorrhoids-postop) — 問題：術後病人無法有效追蹤症狀及獲得衛教；做法：透過日常報告與 AI 提供個性化衛教資訊
 - [Stage_III_Colon_EDR](https://github.com/odafeng/Stage_III_Colon_EDR) — 問題：缺乏針對第三期結腸癌早期遠端復發的預測模型；做法：建立可重複的機器學習分析流程進行模型開發與驗證
-- [crs-knowledge-base](https://github.com/odafeng/crs-knowledge-base) — 問題：臨床醫師在短時間內無法快速查詢大腸直腸外科的關鍵文獻；做法：搭載 AI Agent 自動文獻追蹤系統，快速檢索資料
 - [research](https://github.com/odafeng/research) — 問題：個人頁面，沒有單一待解問題；做法：作品集站，沒有可單獨說明的做法
 - [ctpelvimetry](https://github.com/odafeng/ctpelvimetry) — 問題：手動測量 CT 骨盆尺寸耗時約 15 分鐘，效率低；做法：自動化流程將測量時間縮短至 2 分鐘
 - [MedFeedJournalTracker](https://github.com/odafeng/MedFeedJournalTracker) — 問題：臨床人員無法及時獲取最新文獻資訊；做法：自動抓取期刊文章並透過 LINE 推播通知
@@ -841,6 +848,7 @@
 
 ## [@philia81301-commits](https://github.com/philia81301-commits) {#philia81301-commits}
 
+- [weight-clinic-game](https://github.com/philia81301-commits/weight-clinic-game) — 問題：說明未寫具體痛點；做法：減重門診模擬：互動看診練習
 - [obesity-society-ai-talk](https://github.com/philia81301-commits/obesity-society-ai-talk) — 問題：說明不足，看不出具體痛點；做法：AI相關工具或實驗說明不足
 - [obesity-education-clinic](https://github.com/philia81301-commits/obesity-education-clinic) — 問題：說明未寫具體痛點；做法：教育／診所相關的命令列工具
 - [philia81301-commits.github.io](https://github.com/philia81301-commits/philia81301-commits.github.io) — 問題：個人頁面，沒有單一待解問題；做法：作品集站，沒有可單獨說明的做法
@@ -864,9 +872,9 @@
 
 ## [@shin13](https://github.com/shin13) {#shin13}
 
+- [nhi-knowledge-extractor](https://github.com/shin13/nhi-knowledge-extractor) — 問題：無法自動將健保藥品給付規定文件轉換為結構化格式；做法：使用變深度分塊器和原生表格解析器進行轉換
 - [yt-archive-kit](https://github.com/shin13/yt-archive-kit) — 問題：說明不足，看不出具體痛點；做法：封存資料相關工具或實驗說明不足
 - [opentaimed](https://github.com/shin13/opentaimed) — 問題：AI 助理無法準確查詢台灣藥物資訊，常依賴訓練資料猜測；做法：透過公開 API 查詢 TFDA 官方藥物資訊並附上來源
-- [nhi-knowledge-extractor](https://github.com/shin13/nhi-knowledge-extractor) — 問題：無法自動將健保藥品給付規定文件轉換為結構化格式；做法：使用變深度分塊器和原生表格解析器進行轉換
 - [formulary-gitbook](https://github.com/shin13/formulary-gitbook) — 問題：醫療人員在臨床上無法即時查詢藥品資訊；做法：提供電子書形式的處方集，整合藥品資料與異動公告
 - [ed-gateway](https://github.com/shin13/ed-gateway) — 問題：急診檢傷前的病人陳述零散、警訊容易漏記；做法：結構化收集陳述並套版本控管的警訊篩檢，產出可追溯的護理審閱草稿
 - [Report-Batch-Processing](https://github.com/shin13/Report-Batch-Processing) — 問題：無法將 CXR 自由文本報告結構化為 JSON 標籤；做法：透過 OpenAI 批次 API 將未分析的行轉換為結構化問題並解析回 CSV
@@ -885,15 +893,15 @@
 
 ## [@soanseng](https://github.com/soanseng) {#soanseng}
 
+- [tsosu](https://github.com/soanseng/tsosu) — 問題：現有任務管理器不適合 ADHD 使用者，容易造成焦慮；做法：設計簡化介面，專注於小步驟和進度慶祝
 - [rime-phah-taibun](https://github.com/soanseng/rime-phah-taibun) — 問題：使用者難以用台語書寫，需面對多種書寫系統和拼音標準；做法：提供開源的 Rime 輸入法，支援 POJ/TL 和選擇性聲調輸入
 - [rime-trime-taigi](https://github.com/soanseng/rime-trime-taigi) — 問題：使用者無法方便輸入台語，缺乏專用輸入法；做法：提供台語特化的 Android 輸入法，內建多種輸入方案與功能列
-- [voxpen-android](https://github.com/soanseng/voxpen-android) — 問題：使用者在輸入時無法快速轉換語音為精練文本；做法：透過語音識別和 LLM 進行即時文本轉換與優化
+- [vocbuilderAI](https://github.com/soanseng/vocbuilderAI) — 問題：學習新單字時缺乏詳細的定義和例句；做法：自動生成包含定義、發音和例句的閃卡
 - [voxpen-desktop](https://github.com/soanseng/voxpen-desktop) — 問題：在任何應用程式中無法快速將語音轉換為文字；做法：透過全局熱鍵即時錄音並自動粘貼文本
+- [voxpen-android](https://github.com/soanseng/voxpen-android) — 問題：使用者在輸入時無法快速轉換語音為精練文本；做法：透過語音識別和 LLM 進行即時文本轉換與優化
 - [podcast-use](https://github.com/soanseng/podcast-use) — 問題：在編輯播客時無法有效管理音頻和轉錄內容；做法：自動轉錄音頻並提供可讀的編輯介面和決策列表
 - [thak-tai-bun](https://github.com/soanseng/thak-tai-bun)（已封存） — 問題：使用者無法即時將漢羅轉換為台羅和白話字；做法：提供一頁式網頁即時轉換功能，無需安裝
-- [tsosu](https://github.com/soanseng/tsosu) — 問題：現有任務管理器不適合 ADHD 使用者，容易造成焦慮；做法：設計簡化介面，專注於小步驟和進度慶祝
 - [voxink-website](https://github.com/soanseng/voxink-website) — 問題：使用者在不同平台上無法快速找到語音輸入功能；做法：提供統一的著陸頁面介紹各平台的功能
-- [vocbuilderAI](https://github.com/soanseng/vocbuilderAI) — 問題：學習新單字時缺乏詳細的定義和例句；做法：自動生成包含定義、發音和例句的閃卡
 - [adhd-family-plan](https://github.com/soanseng/adhd-family-plan) — 問題：家庭日常照顧缺乏可預測性，難以執行；做法：提供可執行的家庭工作手冊與計劃生成器
 - [breathloop-validation](https://github.com/soanseng/breathloop-validation) — 問題：缺乏靜態驗證頁面以展示 BreathLoop 功能；做法：建立靜態網頁進行功能驗證展示
 - [vimdojo](https://github.com/soanseng/vimdojo) — 問題：使用者在學習 Vim 時缺乏互動式練習平台；做法：提供從零開始的 Vim 引擎與 RPG 養成系統
@@ -913,9 +921,9 @@
 ## [@t0mst0ne](https://github.com/t0mst0ne) {#t0mst0ne}
 
 - [medical-journal-daily-agent](https://github.com/t0mst0ne/medical-journal-daily-agent) — 問題：無法及時獲取最新醫學期刊文獻摘要；做法：自動抓取 RSS 並翻譯摘要推送至 Telegram
+- [Dementia_education](https://github.com/t0mst0ne/Dementia_education) — 問題：說明不足，看不出具體痛點；做法：失智／教育相關工具或實驗說明不足
 - [t0mst0ne.github.io](https://github.com/t0mst0ne/t0mst0ne.github.io) — 問題：個人頁面，沒有單一待解問題；做法：作品集站，沒有可單獨說明的做法
 - [dementia-uptodate](https://github.com/t0mst0ne/dementia-uptodate) — 問題：無法即時獲取失智症相關的最新研究與臨床試驗資訊；做法：自動彙整並發布每週報告至 GitHub Wiki
-- [Dementia_education](https://github.com/t0mst0ne/Dementia_education) — 問題：說明不足，看不出具體痛點；做法：失智／教育相關工具或實驗說明不足
 - [ob-med-slides-builder](https://github.com/t0mst0ne/ob-med-slides-builder) — 問題：說明未寫具體痛點；做法：閱讀簡報的工具
 - [Stanford_Online](https://github.com/t0mst0ne/Stanford_Online) — 問題：說明不足，看不出具體痛點；做法：線上相關工具或實驗說明不足
 - [NHI_bot](https://github.com/t0mst0ne/NHI_bot) — 問題：無法即時掌握健保署最新醫療政策與公告；做法：自動掃描並推播健保署醫療情報至 Telegram
@@ -1057,15 +1065,15 @@
 
 ## [@tsaiid](https://github.com/tsaiid) {#tsaiid}
 
-- [random-duty](https://github.com/tsaiid/random-duty) — 問題：住院醫師排班時無法快速隨機分配值班；做法：使用單頁應用程式自動生成值班安排
-- [structured-reporting-web-tools](https://github.com/tsaiid/structured-reporting-web-tools) — 問題：放射科醫師在生成癌症分期報告時缺乏標準化工具；做法：提供網頁工具自動計算 TNM 分期並生成報告
+- [gm-i-am-over-18](https://github.com/tsaiid/gm-i-am-over-18) — 問題：訪問網站時需手動隱藏「我已滿18歲」聲明；做法：使用腳本自動隱藏該聲明
 - [radtools.tsai.it](https://github.com/tsaiid/radtools.tsai.it) — 問題：臨床放射科工作流程中缺乏有效的工具來提升準確性；做法：提供多種網頁工具以協助醫療決策
+- [structured-reporting-web-tools](https://github.com/tsaiid/structured-reporting-web-tools) — 問題：放射科醫師在生成癌症分期報告時缺乏標準化工具；做法：提供網頁工具自動計算 TNM 分期並生成報告
 - [ahk-htch](https://github.com/tsaiid/ahk-htch) — 問題：院內影像醫學科報告系統操作繁瑣，缺乏快速鍵與範本；做法：提供 AutoHotkey 腳本自動化常用報告與操作熱鍵
+- [random-duty](https://github.com/tsaiid/random-duty) — 問題：住院醫師排班時無法快速隨機分配值班；做法：使用單頁應用程式自動生成值班安排
 - [MacShuttle](https://github.com/tsaiid/MacShuttle) — 問題：官方驅動程式在現代 macOS 上不相容；做法：提供開源的原生驅動程式與應用程式感知功能
 - [pixel-scanner](https://github.com/tsaiid/pixel-scanner) — 問題：無法進行 OCR 和雲端同步；做法：使用本地會話儲存和手動導出功能
 - [femh-dicom](https://github.com/tsaiid/femh-dicom)（已封存） — 問題：說明未寫具體痛點；做法：DICOM相關工具；偏醫學影像／放射
 - [web-bone-age](https://github.com/tsaiid/web-bone-age) — 問題：現場查詢骨齡 X 光參考圖不便捷；做法：提供依性別與年齡快速查找的網頁應用程式
-- [gm-i-am-over-18](https://github.com/tsaiid/gm-i-am-over-18) — 問題：訪問網站時需手動隱藏「我已滿18歲」聲明；做法：使用腳本自動隱藏該聲明
 - [femh-ris](https://github.com/tsaiid/femh-ris)（已封存） — 問題：說明不足，看不出具體痛點；做法：femh ris：依名稱推斷的工具／實驗沒有可讀說明
 - [ahk-helios](https://github.com/tsaiid/ahk-helios) — 問題：影像醫學科報告系統操作繁瑣，效率低下；做法：使用 AutoHotKey 腳本自動化常用操作
 - [dockerfiles](https://github.com/tsaiid/dockerfiles) — 問題：缺乏針對特定應用的 Dockerfile 範本；做法：提供多種預設的 Dockerfile 以便快速部署環境
@@ -1092,14 +1100,16 @@
 
 ## [@u9401066](https://github.com/u9401066) {#u9401066}
 
+- [muse-dragon-pet-adventure-saga](https://github.com/u9401066/muse-dragon-pet-adventure-saga) — 問題：說明不足，看不出具體痛點；做法：拖曳相關工具或實驗說明不足
+- [pubmed-search-mcp](https://github.com/u9401066/pubmed-search-mcp) — 問題：研究人員在多來源文獻搜尋時缺乏有效工具；做法：提供多來源資料庫的智能文獻搜尋與分析功能
+- [scrapyard-harness](https://github.com/u9401066/scrapyard-harness) — 問題：說明未寫具體痛點；做法：Scrapyard Harness | 挑好用的開源零件，組起來先用，邊用邊補
 - [Barotrauma-CrewWorkPriorities](https://github.com/u9401066/Barotrauma-CrewWorkPriorities) — 問題：說明未寫具體痛點；做法：crew. One work board gives every ship
+- [scrapyard-orca-adapter](https://github.com/u9401066/scrapyard-orca-adapter) — 問題：說明未寫具體痛點；做法：Connect／Orca／Scrapyard／Harness.
 - [nsforge-lean4-bridge](https://github.com/u9401066/nsforge-lean4-bridge) — 問題：說明未寫具體痛點；做法：NSForge／Lean4／橋接／自動／概念驗證相關工具
 - [rootcause-mcp](https://github.com/u9401066/rootcause-mcp) — 問題：臨床事件分析時缺乏結構化的根本原因分析工具；做法：整合魚骨圖、5-Why 和 HFACS-MES 進行分析
 - [medical-calc-mcp](https://github.com/u9401066/medical-calc-mcp) — 問題：AI 代理在進行醫療計算時面臨公式錯誤與版本混淆；做法：提供具文獻支持的醫療計算器，並設計智能工具發現機制
 - [nsforge-mcp](https://github.com/u9401066/nsforge-mcp) — 問題：使用者無法將概念轉換為可驗證的公式；做法：透過確定性推導生成可追溯的公式
 - [pharmacy-mcp](https://github.com/u9401066/pharmacy-mcp) — 問題：現場無法快速獲取藥品資訊及劑量計算；做法：整合多種藥品資料來源，提供統一查詢介面
-- [pubmed-search-mcp](https://github.com/u9401066/pubmed-search-mcp) — 問題：研究人員在多來源文獻搜尋時缺乏有效工具；做法：提供多來源資料庫的智能文獻搜尋與分析功能
-- [scrapyard-harness](https://github.com/u9401066/scrapyard-harness) — 問題：說明未寫具體痛點；做法：Scrapyard Harness | 挑好用的開源零件，組起來先用，邊用邊補
 - [HyperHierarchicalRAG](https://github.com/u9401066/HyperHierarchicalRAG) — 問題：無法有效整合多種知識檢索系統以提升 AI 代理的性能；做法：結合超圖記憶與階層式檢索，實現多模式檢索能力
 - [med-paper-assistant](https://github.com/u9401066/med-paper-assistant) — 問題：學術寫作過程中缺乏可追溯的檢查點和質量控制；做法：整合自動化與人為指導的寫作流程，提供可觀察的檢查點和質量門檻
 - [research-data-explorer](https://github.com/u9401066/research-data-explorer) — 問題：非技術研究者無法進行可重複的探索性數據分析；做法：提供可審計的分析流程，記錄決策與執行結果
@@ -1160,7 +1170,8 @@
 
 - [hospital-lab-viewer](https://github.com/Yuchunchen/hospital-lab-viewer) — 問題：醫師在院內無法快速生成病人檢驗報告；做法：透過擴充功能從 ernode 抓取資料並產生報告
 - [hospital-lab-patterns](https://github.com/Yuchunchen/hospital-lab-patterns) — 問題：無法有效解析實驗室和影像報告中的數據；做法：建立正則表達式模式目錄以提取和計算數值
-- [hospital-lab-reporter](https://github.com/Yuchunchen/hospital-lab-reporter) — 問題：洗腎室缺乏有效的檢驗資料管理工具；做法：用單一 HTML 應用程式管理病患檢驗資料並匯出 CSV
+- [md-viewer](https://github.com/Yuchunchen/md-viewer) — 問題：說明未寫具體痛點；做法：Windows／Markdown／檢視器／瀏覽器相關工具
+- [hospital-lab-reporter](https://github.com/Yuchunchen/hospital-lab-reporter)（已封存） — 問題：洗腎室缺乏有效的檢驗資料管理工具；做法：用單一 HTML 應用程式管理病患檢驗資料並匯出 CSV
 - [VaxCheck](https://github.com/Yuchunchen/VaxCheck) — 問題：醫師在現場無法快速確認病患的疫苗接種資格；做法：透過健保雲端與規則引擎即時檢核疫苗資格
 - [teaching](https://github.com/Yuchunchen/teaching) — 問題：臨床同仁無法快速獲取 AI 實務教材；做法：建立一個結構化的教材庫，並透過 Notion 發布簡化版教案
 - [questionbank_for_gpt](https://github.com/Yuchunchen/questionbank_for_gpt)（已封存） — 問題：無法評估 ChatGPT 在台灣各類執照考試中的表現；做法：收集台灣執照考試題庫以進行能力測試
